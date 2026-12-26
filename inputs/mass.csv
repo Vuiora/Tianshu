@@ -1,0 +1,21 @@
+item,count,total_g,basis
+主囊皮和附件,1,9713.750000000002,baseline-2500
+氦,1,2446.875,baseline-2500
+R8-B195原框,1,2983.557240539694,U2/structure
+外索具旧总账,1,820.0,R8/solver
+机械臂含原工具,1,4000.492,u6world
+下配重,1,300.0,u6world
+机身含电池,6,7038,U10 1173 g each
+机端含主绳,6,387.70909080000007,Aircraft-2500
+branch_1.65m_3g_per_m,4,19.8,U3-seat/mass
+side_terminal,4,40.0,U3-seat/mass
+end_splice_protection,4,40.0,U3-seat/mass
+individual_top_link,2,24.0,U3-seat/mass
+M2_U3_soft_pair,2,7.0,U3-seat/mass
+reserve,1,19.2,U3-seat/mass
+缓冲,6,30.0,u6world
+保夹增量,1,12.0,u6world
+工件,1,250.0,u6world
+L80 six seats,6,507.43764878027224,U7-seat/anchors.csv
+传感、线束及附属件,1,100,U9 add
+机端关节附加预留,6,24,"4 g each, no machining credit"

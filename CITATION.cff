@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this repository and the commit used to reproduce the experiment."
+title: "Tianshu: FloatWork U12 and U13 cooperative lifting simulations"
+type: software
+authors:
+  - name: Tianshu contributors
+repository-code: "https://github.com/Vuiora/Tianshu"
+license: Apache-2.0
+keywords:
+  - cooperative manipulation
+  - load allocation
+  - aerial robotics
+  - MuJoCo
