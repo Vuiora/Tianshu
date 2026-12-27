@@ -1,4 +1,4 @@
-"""U12/U13 laboratory simulation. SI; optical measurements in mm. No flight interface."""
+"""U12/U13 laboratory simulation and opt-in U14 variants. No flight interface."""
 
 import csv
 import json
@@ -69,7 +69,15 @@ def model(src, dst, per, kind, dt, cfg):
     II = np.fromstring(part.get("fullinertia"), sep=" ")
     II[:3] -= cfg.get("add", 0.0) * np.array([1.15**2, 0.0, 1.15**2])
     part.set("fullinertia", w.s(II))
+    if cfg.get("trim_delta_kg_m") or "trim_kg" in cfg:
+        from tianshu.transfer import retrim
+
+        retrim(part, cfg.get("trim_delta_kg_m", 0.0), cfg.get("trim_kg", 0.300))
     install(root, force=10, gap_mm=0.35, mu=0.6, lip=True)
+    if "synchronizer" in cfg:
+        from tianshu.transfer import mount_link
+
+        mount_link(root, cfg["synchronizer"]["kg"])
     wb = root.find("worldbody")
     ob = wb.find("body[@name='object']")
     ob.set("pos", w.s(src))
@@ -124,7 +132,14 @@ def model(src, dst, per, kind, dt, cfg):
         and abs(
             m.body_mass.sum()
             - 0.036
-            - (30.591186351 - 6 * per - save + cfg.get("add", 0.0))
+            - (
+                30.591186351
+                - 6 * per
+                - save
+                + cfg.get("add", 0.0)
+                + cfg.get("synchronizer", {}).get("kg", 0.0)
+                - (0.300 - cfg.get("trim_kg", 0.300))
+            )
         )
         < 1e-6
     )
@@ -166,6 +181,12 @@ def run(cfg):
     m, d = model(src, dst, cfg.get("per", 0), cfg.get("kind", "L80"), dt, cfg)
     sock = Socket(m, cfg)
     air = m.body_mass.sum() - sock.mass
+    # Only the sensitivity suite injects an unobserved buoyancy bias.
+    # The controller still starts with the original buoyancy estimate.
+    lift_loss = cfg.get("lift_loss_N", 0.0)
+    if not 0 <= lift_loss < w.buoy:
+        raise ValueError("Invalid simulated buoyancy deficit")
+    actual_buoyancy = w.buoy - lift_loss
     m.opt.impratio = cfg.get("imp", 5.0)
     if cfg.get("soft", True):
         for sign in (0, 1):
@@ -238,6 +259,11 @@ def run(cfg):
 
     bias = diff = 0.0
     move = cfg.get("move", 4.5)
+    # U14b keeps the moving reference until measured lateral loading has
+    # subsided. The 30 s trial deadline and impact dwell remain unchanged.
+    settle = cfg.get("settle", 0.0)
+    return_by = move
+    quiet_since = None
     vlim = np.array([0.44, 0.45, 0.48, 0.37, 0.47, 0.38])
     hit_steps = round(cfg.get("pulse", 0.3) / dt)
     theta = np.deg2rad(cfg.get("angle", 0.0))
@@ -271,6 +297,13 @@ def run(cfg):
     clash_info = None
     side_duration = 0.0
     ring = Ring(cfg)
+    sync = None
+    if "synchronizer" in cfg:
+        from tianshu.transfer import Coupler
+
+        sync = Coupler(**cfg["synchronizer"])
+    side_start = cfg.get("side_start", 0.4)
+    side_end = side_start + 4.0
     wave = []
     exchange = (Cusp if cfg.get("law") else Exchange)(cfg, ctrl * dt)
     requests = []
@@ -290,6 +323,19 @@ def run(cfg):
         if k % force_dt == 0:
             if k % round(0.05 / dt) == 0:
                 obs = observe(obj[None] * 1000, seed * 11111 + k)[0] / 1000
+            if stage == "move" and settle:
+                if np.linalg.norm(lateral) > 0.45:
+                    return_by = max(return_by, u + settle + cfg["fade"])
+                stable_now = (
+                    u >= return_by
+                    and np.linalg.norm(obs[:2] - b[:2]) < 0.0025
+                    and np.linalg.norm(v[:2]) < 0.012
+                )
+                if stable_now:
+                    if quiet_since is None:
+                        quiet_since = u
+                else:
+                    quiet_since = None
             if k == 0:
                 switch("align")
             if stage == "align" and u >= 1.2 and np.linalg.norm(tcp_pos - a) < 0.0015:
@@ -307,6 +353,9 @@ def run(cfg):
             elif (
                 stage == "move"
                 and u >= move + 0.6
+                and (
+                    not settle or (quiet_since is not None and u - quiet_since >= 0.15)
+                )
                 and np.linalg.norm(obs[:2] - b[:2]) < 0.0025
             ):
                 switch("lower")
@@ -346,7 +395,10 @@ def run(cfg):
             elif stage == "verify" and u >= 2.0:
                 done = "finished"
                 break
-            if u > max(7.0, move + 1.5):
+            age = t - entered if settle else u
+            if age > max(
+                7.0, move + 1.5, return_by + 1.0 if stage == "move" and settle else 0.0
+            ):
                 done = "timeout_" + stage
                 break
             u = t - entered
@@ -383,6 +435,18 @@ def run(cfg):
             if stage == "withdraw":
                 dz = zservo - (zservo + 0.050) * smooth(u / 2.7)
             des = a + (b - a) * path + [0, 0, dz]
+            # During transport, follow observed platform motion along the rail.
+            # Fade to the fixed socket before placing the part. No knowledge
+            # of the true external load, its direction or removal time is used.
+            if stage == "move" and cfg.get("follow"):
+                gain = (
+                    cfg["follow"]
+                    * smooth(u / 0.3)
+                    * smooth((return_by - u) / cfg["fade"])
+                )
+                local = des - shift * path
+                drift_now = x - shift * path + rot @ local - local
+                des[1] += gain * drift_now[1]
             if stage == "move":
                 des[0] += (
                     cfg.get("path_gain", 0.0)
@@ -480,7 +544,7 @@ def run(cfg):
         d.qfrc_applied[:] = 0
         d.xfrc_applied[:] = 0
         # Same transverse load as the U6 grip interval, applied during transfer.
-        if stage == "move" and 0.4 < u < 4.4:
+        if stage == "move" and side_start < u < side_end:
             d.xfrc_applied[oi, :2] = side_vector
         sock.drive(d, t, -1 if start is None else t - start, dt)
         if stage == "verify":
@@ -532,12 +596,18 @@ def run(cfg):
             else 0
         )
         d.qfrc_applied[18:20] = -11.6 * opening
+        if sync:
+            reaction = sync.force(d.qpos[19] - d.qpos[20], d.qvel[18] - d.qvel[19])
+            d.qfrc_applied[18] -= reaction
+            d.qfrc_applied[19] += reaction
         # Buoyancy, drag and six internal spring-damper cables about the mobile base.
-        d.xfrc_applied[bi, :3] = [0.12 if 5 < t < 7 else 0, 0, w.buoy] - 4 * v * np.abs(
-            v
-        )
+        d.xfrc_applied[bi, :3] = [
+            0.12 if 5 < t < 7 else 0,
+            0,
+            actual_buoyancy,
+        ] - 4 * v * np.abs(v)
         d.xfrc_applied[bi, 3:] = (
-            np.cross(x - rot[:, 2] * 1.625 - d.xipos[bi], [0, 0, w.buoy])
+            np.cross(x - rot[:, 2] * 1.625 - d.xipos[bi], [0, 0, actual_buoyancy])
             - 2 * d.qvel[3:6]
         )
         pt = d.site_xpos[si[:, 0]]
@@ -650,7 +720,7 @@ def run(cfg):
             rlocal = np.einsum("nji,nj->ni", r, -pull)
             glocal = -r[:, 2, :] * G
             bearing.append(np.c_[rlocal, glocal])
-        if stage == "move" and 0.4 < u < 4.4:
+        if stage == "move" and side_start < u < side_end:
             side_duration += dt
         mj.mj_step2(m, d)
         if k % force_dt == 0:
@@ -785,6 +855,13 @@ def run(cfg):
         header="time,ratio1,ratio2,ratio3,ratio4,ratio5,ratio6,speed1,speed2,speed3,speed4,speed5,speed6,fx,fy,left,right,jaw1,jaw2,c1,c2,c3,c4,c5,c6",
         comments="",
     )
+    if sync:
+        z.update(
+            synchronizer_peak_N=float(sync.peak),
+            synchronizer_travel_mm=float(sync.travel * 1000),
+        )
+    if settle:
+        z.update(return_by_s=return_by)
     if seat_raw:
         np.savez_compressed(
             D / (name + "_seat.npz"), contact_N=np.array(seat_raw), dt=dt

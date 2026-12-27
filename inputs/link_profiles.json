@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "profiles": {
+    "ws63_wifi": {
+      "transport": "Wi-Fi UDP",
+      "topology": "COM7 STA to COM15 AP",
+      "run_id": "20261227-101046",
+      "payload_bytes": 64,
+      "packets": 300,
+      "matched": 300,
+      "success_rate": 1.0,
+      "median_rtt_ms": 4.624,
+      "p95_rtt_ms": 13.297,
+      "max_rtt_ms": 42.27,
+      "within_15ms": 0.953333,
+      "round_p95_rtt_ms": [12.599, 12.314, 21.244],
+      "test_distance_m": "0.5-1",
+      "watchdog_ms": 150,
+      "control_payload": "simulated_target_only",
+      "flight_controller_bridge": false,
+      "source": "_local/ws63-test/wifi_report.json"
+    },
+    "esp32_wifi": {
+      "transport": "Wi-Fi UDP",
+      "topology": "PC to ESP32",
+      "packets": 100,
+      "matched": 100,
+      "success_rate": 1.0,
+      "median_rtt_ms": 7.9245,
+      "p95_rtt_ms": 15.419,
+      "max_rtt_ms": 75.955,
+      "within_15ms": 0.94,
+      "flight_controller_bridge": false,
+      "source": "_local/esp32-com7/bench.json"
+    },
+    "ws63_sle_opt6": {
+      "transport": "SLE",
+      "topology": "WS63 board to board",
+      "round": 5,
+      "packets": 100,
+      "matched": 100,
+      "success_rate": 1.0,
+      "median_rtt_ms": 15.625,
+      "p95_rtt_ms": 17.201,
+      "max_rtt_ms": 27.164,
+      "within_15ms": 0.06,
+      "flight_controller_bridge": false,
+      "source": "_local/ws63-test/opt6.json"
+    }
+  }
+}

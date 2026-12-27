@@ -25,6 +25,7 @@ Thumbs.db
 *.docx
 *.xlsx
 *.zip
+!/manufacturing/L2-R1/Tianshu-U13-L2-R1.zip
 *.npz
 *.npy
 *.tlog
@@ -32,3 +33,9 @@ Thumbs.db
 *.ulg
 *.param
 *.mp4
+# Keep engineering archives and local submission material out of the public project.
+/CNC加工/
+/output/
+/天枢_U13_CNC_本地核对_未放行.zip
+/天枢_U13_L2_R1_*.zip.sha256
+/inputs/physical_evidence.csv

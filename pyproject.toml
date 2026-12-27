@@ -19,13 +19,22 @@ dependencies = [
 Repository = "https://github.com/Vuiora/Tianshu"
 
 [tool.setuptools]
-packages = ["tianshu", "tianshu.inputs", "tianshu.results.u12", "tianshu.results.u13"]
+packages = ["tianshu", "tianshu.inputs", "tianshu.results.u12", "tianshu.results.u13", "tianshu.results.u14"]
+include-package-data = false
 package-dir = {"tianshu.inputs" = "inputs", "tianshu.results" = "results"}
 
 [tool.setuptools.package-data]
-"tianshu.inputs" = ["*.csv", "*.json", "*.xml"]
+"tianshu.inputs" = [
+  "anchors.json", "arm.xml", "control.json", "fixed.json", "initial.json",
+  "link_profiles.json", "mass.csv", "members.csv", "original.csv",
+  "redistribution.csv", "seats.csv", "trade.csv", "physical_evidence.template.csv",
+]
 "tianshu.results.u12" = ["*.json", "*.csv"]
 "tianshu.results.u13" = ["*.json", "*.csv"]
+"tianshu.results.u14" = ["*.json", "*.csv"]
+
+[tool.setuptools.exclude-package-data]
+"tianshu.inputs" = ["physical_evidence.csv"]
 
 [tool.ruff]
 target-version = "py310"

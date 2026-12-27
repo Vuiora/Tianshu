@@ -187,3 +187,23 @@ def verify():
         count = sum(n for _, n in counts.values())
         totals = ", ".join(f"{name} {p}/{n}" for name, (p, n) in counts.items())
         print(f"U{version}: {count} records consistent. Simulation passes: {totals}")
+    from tianshu.candidate import verify_candidate
+
+    counts = verify_candidate(kg=kg)
+    print("U14: 324 repair, 147 vertical-cycle and 52 static records consistent.")
+    print(
+        "U14c: "
+        + ", ".join(
+            f"{key} {counts[key][0]}/{counts[key][1]}"
+            for key in (
+                "light",
+                "light_stress",
+                "cpaired",
+                "csevere",
+                "operations",
+                "unsettled",
+                "loss",
+                "weaker",
+            )
+        )
+    )

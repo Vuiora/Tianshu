@@ -75,6 +75,8 @@ def check(r):
                 30.4218209701
                 - 6 * s["per"]
                 + s["add"]
+                + s.get("synchronizer", {}).get("kg", 0.0)
+                - (0.300 - s.get("trim_kg", 0.300))
                 - (0.02819529 if s["kind"] == "thin" else 0)
             )
         )
