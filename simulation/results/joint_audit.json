@@ -1,0 +1,17 @@
+{
+  "joint_cases": 7882,
+  "new_paths": 3250,
+  "new_burst_paths": 1951,
+  "min_clearance_m": 0.3896446609406726,
+  "min_separation_m": 0.8,
+  "fixed_coarse": 5277,
+  "others_rejected": 2605,
+  "radio_profiles": 343,
+  "profile_min_bounds": [
+    0.999999982643727,
+    0.9932296713842956,
+    0.997299669132121,
+    0.9083620012176218
+  ],
+  "paired_records": 39410
+}

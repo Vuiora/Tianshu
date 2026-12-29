@@ -1,0 +1,132 @@
+{
+  "dataset": {
+    "layouts": 20,
+    "tasks": 7882,
+    "train_layouts": [
+      "Freiburg101_scan",
+      "Freiburg52_scan",
+      "Freiburg79_scan",
+      "NLB",
+      "lab_a_scan",
+      "lab_b_scan",
+      "lab_c_scan",
+      "lab_d_scan",
+      "lab_f_scan",
+      "lab_intel",
+      "lab_ipa",
+      "office_a",
+      "office_b",
+      "office_c"
+    ],
+    "test_layouts": [
+      "office_d",
+      "office_e",
+      "office_f",
+      "office_g",
+      "office_h",
+      "office_i"
+    ],
+    "train_tasks": 3828,
+    "test_tasks": 4054,
+    "cross_zone_solvable": 709
+  },
+  "selection": {
+    "threshold": 1.55,
+    "training_mean_ratio": 1.0385418461740834,
+    "candidate_count": 201,
+    "selection_rule": "minimum training mean makespan ratio, lower threshold on ties"
+  },
+  "train": {
+    "tasks": 3828,
+    "solvable": 3219,
+    "unreachable": 609,
+    "coverage_if_no_new_entry": 0.8409090909090909,
+    "baseline_mean_ratio": 1.0745930277173361,
+    "baseline_median_ratio": 1.0029850746268656,
+    "baseline_p95_ratio": 1.5602716468590832,
+    "baseline_p99_ratio": 2.001517450682853,
+    "oracle_mean_ratio": 1.0375753180276202,
+    "oracle_median_ratio": 1.0029850746268656,
+    "threshold": 1.55,
+    "adaptive_mean_ratio": 1.0385418461740834,
+    "adaptive_median_ratio": 1.0029850746268656,
+    "adaptive_p95_ratio": 1.3095599393019728,
+    "adaptive_p99_ratio": 1.6285097192224622,
+    "mean_improvement_vs_baseline": 0.03354868365359964,
+    "tasks_no_slower_than_baseline": 3207,
+    "method_counts": {
+      "bfs": 77,
+      "local": 2869,
+      "unreachable": 609,
+      "transfer": 273
+    },
+    "estimated_full_replans": 77,
+    "transfer_decisions": 273
+  },
+  "test": {
+    "tasks": 4054,
+    "solvable": 3728,
+    "unreachable": 326,
+    "coverage_if_no_new_entry": 0.919585594474593,
+    "baseline_mean_ratio": 1.077411278349199,
+    "baseline_median_ratio": 1.0013961605584643,
+    "baseline_p95_ratio": 1.6041884816753926,
+    "baseline_p99_ratio": 2.14165890027959,
+    "oracle_mean_ratio": 1.04317564656904,
+    "oracle_median_ratio": 1.0013961605584643,
+    "threshold": 1.55,
+    "adaptive_mean_ratio": 1.0504027781801548,
+    "adaptive_median_ratio": 1.0013961605584643,
+    "adaptive_p95_ratio": 1.3116928446771379,
+    "adaptive_p99_ratio": 2.14165890027959,
+    "mean_improvement_vs_baseline": 0.025067957530968465,
+    "tasks_no_slower_than_baseline": 3726,
+    "method_counts": {
+      "local": 3369,
+      "unreachable": 326,
+      "transfer": 233,
+      "bfs": 126
+    },
+    "estimated_full_replans": 126,
+    "transfer_decisions": 233
+  },
+  "all": {
+    "tasks": 7882,
+    "solvable": 6947,
+    "unreachable": 935,
+    "coverage_if_no_new_entry": 0.881375285460543,
+    "baseline_mean_ratio": 1.0761053982881703,
+    "baseline_median_ratio": 1.0013961605584643,
+    "baseline_p95_ratio": 1.6041884816753926,
+    "baseline_p99_ratio": 2.14165890027959,
+    "oracle_mean_ratio": 1.0405806476378712,
+    "oracle_median_ratio": 1.0013961605584643,
+    "threshold": 1.55,
+    "adaptive_mean_ratio": 1.0449068317100896,
+    "adaptive_median_ratio": 1.0013961605584643,
+    "adaptive_p95_ratio": 1.3113553113553114,
+    "adaptive_p99_ratio": 2.14165890027959,
+    "mean_improvement_vs_baseline": 0.028992110464003185,
+    "tasks_no_slower_than_baseline": 6933,
+    "method_counts": {
+      "bfs": 203,
+      "local": 6238,
+      "unreachable": 935,
+      "transfer": 506
+    },
+    "estimated_full_replans": 203,
+    "transfer_decisions": 506
+  },
+  "oracle_all": {
+    "tasks": 7882,
+    "solvable": 6947,
+    "unreachable": 935,
+    "coverage_if_no_new_entry": 0.881375285460543,
+    "baseline_mean_ratio": 1.0761053982881703,
+    "baseline_median_ratio": 1.0013961605584643,
+    "baseline_p95_ratio": 1.6041884816753926,
+    "baseline_p99_ratio": 2.14165890027959,
+    "oracle_mean_ratio": 1.0405806476378712,
+    "oracle_median_ratio": 1.0013961605584643
+  }
+}

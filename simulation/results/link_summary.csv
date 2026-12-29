@@ -1,0 +1,4 @@
+group,n,old_fit,code_fit,old_rate,code_rate,median_saving,old_total,code_total,with_blackout
+all,20,7,17,208.5,59.5,0.7146657546850032,33596,9059,0
+dev,14,6,13,178.5,51.0,0.7123458200091366,15445,4427,0
+test,6,1,4,333.0,95.0,0.7156264127932039,18151,4632,0

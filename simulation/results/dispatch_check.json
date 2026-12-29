@@ -1,0 +1,9 @@
+{
+  "matched": 7882,
+  "statuses": {
+    "capacity": 1644,
+    "late": 26,
+    "simulation_ready": 5277,
+    "unreachable": 935
+  }
+}

@@ -1,0 +1,17 @@
+group,metric,n,minimum,median,maximum,within_5s,within_10s,within_20s,within_30s,within_60s
+all,wait_record_s,8,0,2.0,4,8,8,8,8,8
+all,wait_second_location_s,8,4,27.0,60,2,3,4,4,8
+all,wait_other_type_s,8,10,57.0,86,0,1,1,1,5
+all,wait_same_site_other_type_s,8,10,57.0,86,0,1,1,1,5
+chair_living,wait_record_s,4,0,3.0,4,4,4,4,4,4
+chair_living,wait_second_location_s,4,20,46.0,60,0,0,1,1,4
+chair_living,wait_other_type_s,4,42,77.0,86,0,0,0,0,1
+chair_living,wait_same_site_other_type_s,4,54,77.0,86,0,0,0,0,1
+mattress_bedroom,wait_record_s,4,0,1.0,4,4,4,4,4,4
+mattress_bedroom,wait_second_location_s,4,4,6.5,34,2,3,3,3,4
+mattress_bedroom,wait_other_type_s,4,10,49.0,58,0,1,1,1,4
+mattress_bedroom,wait_same_site_other_type_s,4,10,49.0,58,0,1,1,1,4
+exclude_SDC10,wait_record_s,7,0,2,4,7,7,7,7,7
+exclude_SDC10,wait_second_location_s,7,4,20,60,2,3,4,4,7
+exclude_SDC10,wait_other_type_s,7,10,56,86,0,1,1,1,5
+exclude_SDC10,wait_same_site_other_type_s,7,10,56,86,0,1,1,1,5

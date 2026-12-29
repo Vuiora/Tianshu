@@ -1,0 +1,65 @@
+{
+  "trials_per_case": 256,
+  "paired": true,
+  "schemes": 343,
+  "protocols": [
+    "paper",
+    "stage2",
+    "stage3",
+    "adaptive",
+    "fixed",
+    "with_bridge",
+    "strict"
+  ],
+  "training_laws": [
+    [
+      0.05,
+      0.05
+    ],
+    [
+      0.05,
+      0.8
+    ],
+    [
+      0.1,
+      0.1
+    ],
+    [
+      0.05,
+      0.9
+    ]
+  ],
+  "replay": [
+    [
+      "independent",
+      "iid",
+      0.05,
+      0.05
+    ],
+    [
+      "burst5",
+      "burst",
+      0.05,
+      0.8
+    ],
+    [
+      "burst10_mismatch",
+      "burst",
+      0.05,
+      0.9
+    ],
+    [
+      "iid10_mismatch",
+      "iid",
+      0.1,
+      0.1
+    ],
+    [
+      "mixed08",
+      "burst",
+      0.08,
+      0.7
+    ]
+  ],
+  "total_trials": 10088960
+}

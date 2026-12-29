@@ -1,0 +1,24 @@
+{
+  "tested_sizes": 201,
+  "successful_decodes": 3665,
+  "insufficient_rejected": 201,
+  "full_interleaved_triplets": 343,
+  "laws": [
+    [
+      0.05,
+      0.05
+    ],
+    [
+      0.05,
+      0.8
+    ],
+    [
+      0.1,
+      0.1
+    ],
+    [
+      0.05,
+      0.9
+    ]
+  ]
+}

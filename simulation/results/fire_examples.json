@@ -1,0 +1,2386 @@
+{
+  "SDC02": [
+    [
+      {
+        "tick": 0,
+        "record": "SDC02-Ion2E",
+        "created": 0,
+        "erased": 0,
+        "verified": 0,
+        "queued": 0
+      },
+      {
+        "tick": 5,
+        "record": "SDC02-Ion4E",
+        "created": 4,
+        "erased": 0,
+        "verified": 0,
+        "queued": 0
+      },
+      {
+        "tick": 20,
+        "record": "SDC02-Ion1D",
+        "created": 20,
+        "erased": 0,
+        "verified": 1,
+        "queued": 0
+      },
+      {
+        "tick": 25,
+        "record": "SDC02-Ion3D",
+        "created": 24,
+        "erased": 0,
+        "verified": 1,
+        "queued": 0
+      },
+      {
+        "tick": 45,
+        "record": "SDC02-Pho3C",
+        "created": 42,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 50,
+        "record": "SDC02-Ion1B",
+        "created": 46,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 55,
+        "record": "SDC02-Ion1C",
+        "created": 46,
+        "erased": 0,
+        "verified": 3,
+        "queued": 2
+      },
+      {
+        "tick": 60,
+        "record": "SDC02-Ion3C",
+        "created": 54,
+        "erased": 0,
+        "verified": 3,
+        "queued": 2
+      },
+      {
+        "tick": 65,
+        "record": "SDC02-Pho2E",
+        "created": 54,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 70,
+        "record": "SDC02-Ion3B",
+        "created": 58,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 80,
+        "record": "SDC02-Pho3A",
+        "created": 78,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 85,
+        "record": "SDC02-Ion1A",
+        "created": 82,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 100,
+        "record": "SDC02-Pho1D",
+        "created": 96,
+        "erased": 0,
+        "verified": 3,
+        "queued": 2
+      },
+      {
+        "tick": 105,
+        "record": "SDC02-Pho1C",
+        "created": 98,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 110,
+        "record": "SDC02-Ion3A",
+        "created": 100,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 115,
+        "record": "SDC02-Pho1B",
+        "created": 110,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 130,
+        "record": "SDC02-Pho1A",
+        "created": 130,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 140,
+        "record": "SDC02-Ion4A",
+        "created": 136,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 160,
+        "record": "SDC02-Ion4C",
+        "created": 158,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      }
+    ],
+    [
+      {
+        "tick": 0,
+        "record": "SDC02-Ion2E",
+        "created": 0,
+        "erased": 0,
+        "verified": 0,
+        "queued": 0
+      },
+      {
+        "tick": 5,
+        "record": "SDC02-Ion4E",
+        "created": 4,
+        "erased": 0,
+        "verified": 0,
+        "queued": 0
+      },
+      {
+        "tick": 20,
+        "record": "SDC02-Ion1D",
+        "created": 20,
+        "erased": 0,
+        "verified": 1,
+        "queued": 0
+      },
+      {
+        "tick": 25,
+        "record": "SDC02-Ion3D",
+        "created": 24,
+        "erased": 0,
+        "verified": 1,
+        "queued": 0
+      },
+      {
+        "tick": 45,
+        "record": "SDC02-Pho3C",
+        "created": 42,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 50,
+        "record": "SDC02-Ion1B",
+        "created": 46,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 55,
+        "record": "SDC02-Ion1C",
+        "created": 46,
+        "erased": 0,
+        "verified": 3,
+        "queued": 2
+      },
+      {
+        "tick": 60,
+        "record": "SDC02-Ion3C",
+        "created": 54,
+        "erased": 0,
+        "verified": 3,
+        "queued": 2
+      },
+      {
+        "tick": 65,
+        "record": "SDC02-Pho2E",
+        "created": 54,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 70,
+        "record": "SDC02-Ion3B",
+        "created": 58,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 80,
+        "record": "SDC02-Pho3A",
+        "created": 78,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 85,
+        "record": "SDC02-Ion1A",
+        "created": 82,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 100,
+        "record": "SDC02-Pho1D",
+        "created": 96,
+        "erased": 0,
+        "verified": 3,
+        "queued": 2
+      },
+      {
+        "tick": 105,
+        "record": "SDC02-Pho1C",
+        "created": 98,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 110,
+        "record": "SDC02-Ion3A",
+        "created": 100,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 115,
+        "record": "SDC02-Pho1B",
+        "created": 110,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 130,
+        "record": "SDC02-Pho1A",
+        "created": 130,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 140,
+        "record": "SDC02-Ion4A",
+        "created": 136,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 160,
+        "record": "SDC02-Ion4C",
+        "created": 158,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      }
+    ]
+  ],
+  "SDC05": [
+    [
+      {
+        "tick": 0,
+        "record": "SDC05-Ion2B",
+        "created": 0,
+        "erased": 0,
+        "verified": 0,
+        "queued": 1
+      },
+      {
+        "tick": 5,
+        "record": "SDC05-Ion4B",
+        "created": 0,
+        "erased": 0,
+        "verified": 0,
+        "queued": 2
+      },
+      {
+        "tick": 10,
+        "record": "SDC05-Ion1D",
+        "created": 5,
+        "erased": 0,
+        "verified": 1,
+        "queued": 3
+      },
+      {
+        "tick": 15,
+        "record": "SDC05-Ion3D",
+        "created": 5,
+        "erased": 0,
+        "verified": 1,
+        "queued": 2
+      },
+      {
+        "tick": 20,
+        "record": "SDC05-Pho1D",
+        "created": 10,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 25,
+        "record": "SDC05-Pho2B",
+        "created": 10,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 30,
+        "record": "SDC05-Ion3E",
+        "created": 30,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 35,
+        "record": "SDC05-Ion1E",
+        "created": 35,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 75,
+        "record": "SDC05-Pho3C",
+        "created": 75,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 85,
+        "record": "SDC05-Ion1C",
+        "created": 85,
+        "erased": 1,
+        "verified": 3,
+        "queued": 3
+      },
+      {
+        "tick": 90,
+        "record": "SDC05-Ion1C",
+        "created": 85,
+        "erased": 0,
+        "verified": 3,
+        "queued": 2
+      },
+      {
+        "tick": 95,
+        "record": "SDC05-Ion3C",
+        "created": 85,
+        "erased": 0,
+        "verified": 3,
+        "queued": 2
+      },
+      {
+        "tick": 100,
+        "record": "SDC05-Pho1E",
+        "created": 85,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 105,
+        "record": "SDC05-Pho1C",
+        "created": 95,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 115,
+        "record": "SDC05-Ion1A",
+        "created": 115,
+        "erased": 0,
+        "verified": 3,
+        "queued": 2
+      },
+      {
+        "tick": 120,
+        "record": "SDC05-Ion3A",
+        "created": 115,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 125,
+        "record": "SDC05-Pho3A",
+        "created": 115,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 130,
+        "record": "SDC05-Ion4C",
+        "created": 130,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 135,
+        "record": "SDC05-Pho1A",
+        "created": 135,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 140,
+        "record": "SDC05-Ion4A",
+        "created": 140,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 150,
+        "record": "SDC05-Pho3E",
+        "created": 150,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 160,
+        "record": "SDC05-Ion4E",
+        "created": 160,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      }
+    ],
+    [
+      {
+        "tick": 0,
+        "record": "SDC05-Ion2B",
+        "created": 0,
+        "erased": 0,
+        "verified": 0,
+        "queued": 1
+      },
+      {
+        "tick": 5,
+        "record": "SDC05-Ion1D",
+        "created": 5,
+        "erased": 0,
+        "verified": 1,
+        "queued": 2
+      },
+      {
+        "tick": 10,
+        "record": "SDC05-Pho1D",
+        "created": 10,
+        "erased": 0,
+        "verified": 3,
+        "queued": 3
+      },
+      {
+        "tick": 15,
+        "record": "SDC05-Ion4B",
+        "created": 0,
+        "erased": 0,
+        "verified": 3,
+        "queued": 2
+      },
+      {
+        "tick": 20,
+        "record": "SDC05-Ion3D",
+        "created": 5,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 25,
+        "record": "SDC05-Pho2B",
+        "created": 10,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 30,
+        "record": "SDC05-Ion3E",
+        "created": 30,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 35,
+        "record": "SDC05-Ion1E",
+        "created": 35,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 75,
+        "record": "SDC05-Pho3C",
+        "created": 75,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 85,
+        "record": "SDC05-Ion1C",
+        "created": 85,
+        "erased": 1,
+        "verified": 3,
+        "queued": 3
+      },
+      {
+        "tick": 90,
+        "record": "SDC05-Ion1C",
+        "created": 85,
+        "erased": 0,
+        "verified": 3,
+        "queued": 2
+      },
+      {
+        "tick": 95,
+        "record": "SDC05-Ion3C",
+        "created": 85,
+        "erased": 0,
+        "verified": 3,
+        "queued": 2
+      },
+      {
+        "tick": 100,
+        "record": "SDC05-Pho1E",
+        "created": 85,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 105,
+        "record": "SDC05-Pho1C",
+        "created": 95,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 115,
+        "record": "SDC05-Ion1A",
+        "created": 115,
+        "erased": 0,
+        "verified": 3,
+        "queued": 2
+      },
+      {
+        "tick": 120,
+        "record": "SDC05-Ion3A",
+        "created": 115,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 125,
+        "record": "SDC05-Pho3A",
+        "created": 115,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 130,
+        "record": "SDC05-Ion4C",
+        "created": 130,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 135,
+        "record": "SDC05-Pho1A",
+        "created": 135,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 140,
+        "record": "SDC05-Ion4A",
+        "created": 140,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 150,
+        "record": "SDC05-Pho3E",
+        "created": 150,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 160,
+        "record": "SDC05-Ion4E",
+        "created": 160,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      }
+    ]
+  ],
+  "SDC07": [
+    [
+      {
+        "tick": 0,
+        "record": "SDC07-Ion2B",
+        "created": 0,
+        "erased": 0,
+        "verified": 0,
+        "queued": 0
+      },
+      {
+        "tick": 5,
+        "record": "SDC07-Ion4B",
+        "created": 4,
+        "erased": 0,
+        "verified": 0,
+        "queued": 0
+      },
+      {
+        "tick": 35,
+        "record": "SDC07-Ion3E",
+        "created": 34,
+        "erased": 0,
+        "verified": 1,
+        "queued": 0
+      },
+      {
+        "tick": 40,
+        "record": "SDC07-Ion4E",
+        "created": 36,
+        "erased": 0,
+        "verified": 1,
+        "queued": 0
+      },
+      {
+        "tick": 45,
+        "record": "SDC07-Pho2B",
+        "created": 42,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 55,
+        "record": "SDC07-Ion1E",
+        "created": 52,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 75,
+        "record": "SDC07-Pho3E",
+        "created": 72,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 85,
+        "record": "SDC07-Ion1C",
+        "created": 82,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 90,
+        "record": "SDC07-Ion3C",
+        "created": 86,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 95,
+        "record": "SDC07-Pho1C",
+        "created": 92,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 100,
+        "record": "SDC07-Pho1E",
+        "created": 92,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 110,
+        "record": "SDC07-Ion1A",
+        "created": 108,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 115,
+        "record": "SDC07-Ion3A",
+        "created": 110,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 125,
+        "record": "SDC07-Pho1A",
+        "created": 124,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      }
+    ],
+    [
+      {
+        "tick": 0,
+        "record": "SDC07-Ion2B",
+        "created": 0,
+        "erased": 0,
+        "verified": 0,
+        "queued": 0
+      },
+      {
+        "tick": 5,
+        "record": "SDC07-Ion4B",
+        "created": 4,
+        "erased": 0,
+        "verified": 0,
+        "queued": 0
+      },
+      {
+        "tick": 35,
+        "record": "SDC07-Ion3E",
+        "created": 34,
+        "erased": 0,
+        "verified": 1,
+        "queued": 0
+      },
+      {
+        "tick": 40,
+        "record": "SDC07-Ion4E",
+        "created": 36,
+        "erased": 0,
+        "verified": 1,
+        "queued": 0
+      },
+      {
+        "tick": 45,
+        "record": "SDC07-Pho2B",
+        "created": 42,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 55,
+        "record": "SDC07-Ion1E",
+        "created": 52,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 75,
+        "record": "SDC07-Pho3E",
+        "created": 72,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 85,
+        "record": "SDC07-Ion1C",
+        "created": 82,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 90,
+        "record": "SDC07-Ion3C",
+        "created": 86,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 95,
+        "record": "SDC07-Pho1C",
+        "created": 92,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 100,
+        "record": "SDC07-Pho1E",
+        "created": 92,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 110,
+        "record": "SDC07-Ion1A",
+        "created": 108,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 115,
+        "record": "SDC07-Ion3A",
+        "created": 110,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 125,
+        "record": "SDC07-Pho1A",
+        "created": 124,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      }
+    ]
+  ],
+  "SDC10": [
+    [
+      {
+        "tick": 0,
+        "record": "SDC10-Ion2E",
+        "created": 0,
+        "erased": 0,
+        "verified": 0,
+        "queued": 0
+      },
+      {
+        "tick": 5,
+        "record": "SDC10-Ion4E",
+        "created": 4,
+        "erased": 0,
+        "verified": 0,
+        "queued": 0
+      },
+      {
+        "tick": 35,
+        "record": "SDC10-Ion4D",
+        "created": 34,
+        "erased": 0,
+        "verified": 1,
+        "queued": 0
+      },
+      {
+        "tick": 40,
+        "record": "SDC10-Ion1D",
+        "created": 36,
+        "erased": 0,
+        "verified": 1,
+        "queued": 1
+      },
+      {
+        "tick": 45,
+        "record": "SDC10-Ion3B",
+        "created": 38,
+        "erased": 0,
+        "verified": 1,
+        "queued": 1
+      },
+      {
+        "tick": 50,
+        "record": "SDC10-Ion3D",
+        "created": 42,
+        "erased": 0,
+        "verified": 1,
+        "queued": 1
+      },
+      {
+        "tick": 55,
+        "record": "SDC10-Ion1C",
+        "created": 46,
+        "erased": 0,
+        "verified": 1,
+        "queued": 0
+      },
+      {
+        "tick": 65,
+        "record": "SDC10-Ion3C",
+        "created": 62,
+        "erased": 0,
+        "verified": 1,
+        "queued": 1
+      },
+      {
+        "tick": 70,
+        "record": "SDC10-Ion4B",
+        "created": 62,
+        "erased": 0,
+        "verified": 1,
+        "queued": 1
+      },
+      {
+        "tick": 75,
+        "record": "SDC10-Pho2E",
+        "created": 68,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 85,
+        "record": "SDC10-Ion1A",
+        "created": 82,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 100,
+        "record": "SDC10-Pho3D",
+        "created": 100,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 105,
+        "record": "SDC10-Ion3A",
+        "created": 102,
+        "erased": 0,
+        "verified": 3,
+        "queued": 2
+      },
+      {
+        "tick": 110,
+        "record": "SDC10-Pho1D",
+        "created": 102,
+        "erased": 0,
+        "verified": 3,
+        "queued": 2
+      },
+      {
+        "tick": 115,
+        "record": "SDC10-Pho3B",
+        "created": 102,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 120,
+        "record": "SDC10-Pho1C",
+        "created": 110,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 135,
+        "record": "SDC10-Pho1A",
+        "created": 132,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      }
+    ],
+    [
+      {
+        "tick": 0,
+        "record": "SDC10-Ion2E",
+        "created": 0,
+        "erased": 0,
+        "verified": 0,
+        "queued": 0
+      },
+      {
+        "tick": 5,
+        "record": "SDC10-Ion4E",
+        "created": 4,
+        "erased": 0,
+        "verified": 0,
+        "queued": 0
+      },
+      {
+        "tick": 35,
+        "record": "SDC10-Ion4D",
+        "created": 34,
+        "erased": 0,
+        "verified": 1,
+        "queued": 0
+      },
+      {
+        "tick": 40,
+        "record": "SDC10-Ion1D",
+        "created": 36,
+        "erased": 0,
+        "verified": 1,
+        "queued": 1
+      },
+      {
+        "tick": 45,
+        "record": "SDC10-Ion3B",
+        "created": 38,
+        "erased": 0,
+        "verified": 1,
+        "queued": 1
+      },
+      {
+        "tick": 50,
+        "record": "SDC10-Ion3D",
+        "created": 42,
+        "erased": 0,
+        "verified": 1,
+        "queued": 1
+      },
+      {
+        "tick": 55,
+        "record": "SDC10-Ion1C",
+        "created": 46,
+        "erased": 0,
+        "verified": 1,
+        "queued": 0
+      },
+      {
+        "tick": 65,
+        "record": "SDC10-Ion3C",
+        "created": 62,
+        "erased": 0,
+        "verified": 1,
+        "queued": 1
+      },
+      {
+        "tick": 70,
+        "record": "SDC10-Pho2E",
+        "created": 68,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 75,
+        "record": "SDC10-Ion4B",
+        "created": 62,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 85,
+        "record": "SDC10-Ion1A",
+        "created": 82,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 100,
+        "record": "SDC10-Pho3D",
+        "created": 100,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 105,
+        "record": "SDC10-Ion3A",
+        "created": 102,
+        "erased": 0,
+        "verified": 3,
+        "queued": 2
+      },
+      {
+        "tick": 110,
+        "record": "SDC10-Pho1D",
+        "created": 102,
+        "erased": 0,
+        "verified": 3,
+        "queued": 2
+      },
+      {
+        "tick": 115,
+        "record": "SDC10-Pho3B",
+        "created": 102,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 120,
+        "record": "SDC10-Pho1C",
+        "created": 110,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 135,
+        "record": "SDC10-Pho1A",
+        "created": 132,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      }
+    ]
+  ],
+  "SDC33": [
+    [
+      {
+        "tick": 0,
+        "record": "SDC33-Ion2E",
+        "created": 0,
+        "erased": 1,
+        "verified": -1,
+        "queued": 1
+      },
+      {
+        "tick": 5,
+        "record": "SDC33-Ion2E",
+        "created": 0,
+        "erased": 1,
+        "verified": -1,
+        "queued": 2
+      },
+      {
+        "tick": 10,
+        "record": "SDC33-Ion2E",
+        "created": 0,
+        "erased": 0,
+        "verified": 0,
+        "queued": 1
+      },
+      {
+        "tick": 15,
+        "record": "SDC33-Ion4E",
+        "created": 2,
+        "erased": 0,
+        "verified": 0,
+        "queued": 0
+      },
+      {
+        "tick": 60,
+        "record": "SDC33-Ion3D",
+        "created": 60,
+        "erased": 0,
+        "verified": 1,
+        "queued": 1
+      },
+      {
+        "tick": 65,
+        "record": "SDC33-Ion4C",
+        "created": 60,
+        "erased": 0,
+        "verified": 1,
+        "queued": 3
+      },
+      {
+        "tick": 70,
+        "record": "SDC33-Ion1B",
+        "created": 62,
+        "erased": 0,
+        "verified": 1,
+        "queued": 3
+      },
+      {
+        "tick": 75,
+        "record": "SDC33-Ion4D",
+        "created": 62,
+        "erased": 0,
+        "verified": 1,
+        "queued": 2
+      },
+      {
+        "tick": 80,
+        "record": "SDC33-Ion1D",
+        "created": 64,
+        "erased": 0,
+        "verified": 1,
+        "queued": 1
+      },
+      {
+        "tick": 85,
+        "record": "SDC33-Ion3C",
+        "created": 68,
+        "erased": 0,
+        "verified": 1,
+        "queued": 0
+      },
+      {
+        "tick": 90,
+        "record": "SDC33-Pho2E",
+        "created": 86,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 95,
+        "record": "SDC33-Ion1C",
+        "created": 88,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 100,
+        "record": "SDC33-Ion3B",
+        "created": 92,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 105,
+        "record": "SDC33-Ion3A",
+        "created": 96,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 110,
+        "record": "SDC33-Ion1A",
+        "created": 110,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 115,
+        "record": "SDC33-Ion4B",
+        "created": 110,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 120,
+        "record": "SDC33-Ion4A",
+        "created": 112,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 125,
+        "record": "SDC33-Pho1D",
+        "created": 118,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 130,
+        "record": "SDC33-Pho1C",
+        "created": 130,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 140,
+        "record": "SDC33-Pho3D",
+        "created": 140,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 165,
+        "record": "SDC33-Pho1A",
+        "created": 164,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 170,
+        "record": "SDC33-Pho1B",
+        "created": 164,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 185,
+        "record": "SDC33-Pho3C",
+        "created": 182,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      }
+    ],
+    [
+      {
+        "tick": 0,
+        "record": "SDC33-Ion2E",
+        "created": 0,
+        "erased": 1,
+        "verified": -1,
+        "queued": 1
+      },
+      {
+        "tick": 5,
+        "record": "SDC33-Ion2E",
+        "created": 0,
+        "erased": 1,
+        "verified": -1,
+        "queued": 2
+      },
+      {
+        "tick": 10,
+        "record": "SDC33-Ion2E",
+        "created": 0,
+        "erased": 0,
+        "verified": 0,
+        "queued": 1
+      },
+      {
+        "tick": 15,
+        "record": "SDC33-Ion4E",
+        "created": 2,
+        "erased": 0,
+        "verified": 0,
+        "queued": 0
+      },
+      {
+        "tick": 60,
+        "record": "SDC33-Ion3D",
+        "created": 60,
+        "erased": 0,
+        "verified": 1,
+        "queued": 1
+      },
+      {
+        "tick": 65,
+        "record": "SDC33-Ion4C",
+        "created": 60,
+        "erased": 0,
+        "verified": 1,
+        "queued": 3
+      },
+      {
+        "tick": 70,
+        "record": "SDC33-Ion1B",
+        "created": 62,
+        "erased": 0,
+        "verified": 1,
+        "queued": 3
+      },
+      {
+        "tick": 75,
+        "record": "SDC33-Ion4D",
+        "created": 62,
+        "erased": 0,
+        "verified": 1,
+        "queued": 2
+      },
+      {
+        "tick": 80,
+        "record": "SDC33-Ion1D",
+        "created": 64,
+        "erased": 0,
+        "verified": 1,
+        "queued": 1
+      },
+      {
+        "tick": 85,
+        "record": "SDC33-Ion3C",
+        "created": 68,
+        "erased": 0,
+        "verified": 1,
+        "queued": 0
+      },
+      {
+        "tick": 90,
+        "record": "SDC33-Pho2E",
+        "created": 86,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 95,
+        "record": "SDC33-Ion1C",
+        "created": 88,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 100,
+        "record": "SDC33-Ion3B",
+        "created": 92,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 105,
+        "record": "SDC33-Ion3A",
+        "created": 96,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 110,
+        "record": "SDC33-Ion1A",
+        "created": 110,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 115,
+        "record": "SDC33-Ion4B",
+        "created": 110,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 120,
+        "record": "SDC33-Ion4A",
+        "created": 112,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 125,
+        "record": "SDC33-Pho1D",
+        "created": 118,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 130,
+        "record": "SDC33-Pho1C",
+        "created": 130,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 140,
+        "record": "SDC33-Pho3D",
+        "created": 140,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 165,
+        "record": "SDC33-Pho1A",
+        "created": 164,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 170,
+        "record": "SDC33-Pho1B",
+        "created": 164,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 185,
+        "record": "SDC33-Pho3C",
+        "created": 182,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      }
+    ]
+  ],
+  "SDC35": [
+    [
+      {
+        "tick": 0,
+        "record": "SDC35-Ion2E",
+        "created": 0,
+        "erased": 0,
+        "verified": 0,
+        "queued": 1
+      },
+      {
+        "tick": 5,
+        "record": "SDC35-Ion4E",
+        "created": 0,
+        "erased": 0,
+        "verified": 0,
+        "queued": 0
+      },
+      {
+        "tick": 60,
+        "record": "SDC35-Ion4C",
+        "created": 58,
+        "erased": 0,
+        "verified": 1,
+        "queued": 0
+      },
+      {
+        "tick": 65,
+        "record": "SDC35-Ion3D",
+        "created": 64,
+        "erased": 0,
+        "verified": 1,
+        "queued": 0
+      },
+      {
+        "tick": 70,
+        "record": "SDC35-Ion1D",
+        "created": 66,
+        "erased": 0,
+        "verified": 1,
+        "queued": 2
+      },
+      {
+        "tick": 75,
+        "record": "SDC35-Ion3C",
+        "created": 68,
+        "erased": 0,
+        "verified": 1,
+        "queued": 2
+      },
+      {
+        "tick": 80,
+        "record": "SDC35-Ion1B",
+        "created": 70,
+        "erased": 0,
+        "verified": 1,
+        "queued": 1
+      },
+      {
+        "tick": 85,
+        "record": "SDC35-Ion4D",
+        "created": 72,
+        "erased": 0,
+        "verified": 1,
+        "queued": 0
+      },
+      {
+        "tick": 90,
+        "record": "SDC35-Pho2E",
+        "created": 86,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 95,
+        "record": "SDC35-Ion3B",
+        "created": 94,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 100,
+        "record": "SDC35-Ion1C",
+        "created": 98,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 105,
+        "record": "SDC35-Ion3A",
+        "created": 104,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 110,
+        "record": "SDC35-Ion4B",
+        "created": 110,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 115,
+        "record": "SDC35-Pho1C",
+        "created": 112,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 120,
+        "record": "SDC35-Ion1A",
+        "created": 116,
+        "erased": 0,
+        "verified": 3,
+        "queued": 2
+      },
+      {
+        "tick": 125,
+        "record": "SDC35-Ion4A",
+        "created": 116,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 130,
+        "record": "SDC35-Pho1D",
+        "created": 120,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 135,
+        "record": "SDC35-Pho1B",
+        "created": 128,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 140,
+        "record": "SDC35-Pho3D",
+        "created": 132,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 145,
+        "record": "SDC35-Pho1A",
+        "created": 138,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 165,
+        "record": "SDC35-Pho3B",
+        "created": 164,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 170,
+        "record": "SDC35-Pho3C",
+        "created": 164,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      }
+    ],
+    [
+      {
+        "tick": 0,
+        "record": "SDC35-Ion2E",
+        "created": 0,
+        "erased": 0,
+        "verified": 0,
+        "queued": 1
+      },
+      {
+        "tick": 5,
+        "record": "SDC35-Ion4E",
+        "created": 0,
+        "erased": 0,
+        "verified": 0,
+        "queued": 0
+      },
+      {
+        "tick": 60,
+        "record": "SDC35-Ion4C",
+        "created": 58,
+        "erased": 0,
+        "verified": 1,
+        "queued": 0
+      },
+      {
+        "tick": 65,
+        "record": "SDC35-Ion3D",
+        "created": 64,
+        "erased": 0,
+        "verified": 1,
+        "queued": 0
+      },
+      {
+        "tick": 70,
+        "record": "SDC35-Ion1D",
+        "created": 66,
+        "erased": 0,
+        "verified": 1,
+        "queued": 2
+      },
+      {
+        "tick": 75,
+        "record": "SDC35-Ion3C",
+        "created": 68,
+        "erased": 0,
+        "verified": 1,
+        "queued": 2
+      },
+      {
+        "tick": 80,
+        "record": "SDC35-Ion1B",
+        "created": 70,
+        "erased": 0,
+        "verified": 1,
+        "queued": 1
+      },
+      {
+        "tick": 85,
+        "record": "SDC35-Ion4D",
+        "created": 72,
+        "erased": 0,
+        "verified": 1,
+        "queued": 0
+      },
+      {
+        "tick": 90,
+        "record": "SDC35-Pho2E",
+        "created": 86,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 95,
+        "record": "SDC35-Ion3B",
+        "created": 94,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 100,
+        "record": "SDC35-Ion1C",
+        "created": 98,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 105,
+        "record": "SDC35-Ion3A",
+        "created": 104,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 110,
+        "record": "SDC35-Ion4B",
+        "created": 110,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 115,
+        "record": "SDC35-Pho1C",
+        "created": 112,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 120,
+        "record": "SDC35-Ion1A",
+        "created": 116,
+        "erased": 0,
+        "verified": 3,
+        "queued": 2
+      },
+      {
+        "tick": 125,
+        "record": "SDC35-Ion4A",
+        "created": 116,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 130,
+        "record": "SDC35-Pho1D",
+        "created": 120,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 135,
+        "record": "SDC35-Pho1B",
+        "created": 128,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 140,
+        "record": "SDC35-Pho3D",
+        "created": 132,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 145,
+        "record": "SDC35-Pho1A",
+        "created": 138,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 165,
+        "record": "SDC35-Pho3B",
+        "created": 164,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 170,
+        "record": "SDC35-Pho3C",
+        "created": 164,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      }
+    ]
+  ],
+  "SDC38": [
+    [
+      {
+        "tick": 0,
+        "record": "SDC38-Ion4B",
+        "created": 0,
+        "erased": 0,
+        "verified": 0,
+        "queued": 0
+      },
+      {
+        "tick": 5,
+        "record": "SDC38-Ion2B",
+        "created": 2,
+        "erased": 0,
+        "verified": 0,
+        "queued": 0
+      },
+      {
+        "tick": 10,
+        "record": "SDC38-Ion2D",
+        "created": 8,
+        "erased": 0,
+        "verified": 1,
+        "queued": 1
+      },
+      {
+        "tick": 15,
+        "record": "SDC38-Ion4D",
+        "created": 10,
+        "erased": 0,
+        "verified": 1,
+        "queued": 0
+      },
+      {
+        "tick": 40,
+        "record": "SDC38-Ion3E",
+        "created": 36,
+        "erased": 0,
+        "verified": 1,
+        "queued": 0
+      },
+      {
+        "tick": 60,
+        "record": "SDC38-Pho2B",
+        "created": 58,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 70,
+        "record": "SDC38-Pho2D",
+        "created": 68,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 75,
+        "record": "SDC38-Pho1E",
+        "created": 74,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 80,
+        "record": "SDC38-Ion1E",
+        "created": 76,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 85,
+        "record": "SDC38-Ion3C",
+        "created": 82,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 90,
+        "record": "SDC38-Ion4C",
+        "created": 82,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 100,
+        "record": "SDC38-Pho1C",
+        "created": 96,
+        "erased": 1,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 105,
+        "record": "SDC38-Pho1C",
+        "created": 96,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 110,
+        "record": "SDC38-Ion3A",
+        "created": 106,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 115,
+        "record": "SDC38-Ion1A",
+        "created": 108,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 120,
+        "record": "SDC38-Ion4A",
+        "created": 112,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 130,
+        "record": "SDC38-Pho3C",
+        "created": 130,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 135,
+        "record": "SDC38-Pho1A",
+        "created": 134,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      }
+    ],
+    [
+      {
+        "tick": 0,
+        "record": "SDC38-Ion4B",
+        "created": 0,
+        "erased": 0,
+        "verified": 0,
+        "queued": 0
+      },
+      {
+        "tick": 5,
+        "record": "SDC38-Ion2B",
+        "created": 2,
+        "erased": 0,
+        "verified": 0,
+        "queued": 0
+      },
+      {
+        "tick": 10,
+        "record": "SDC38-Ion2D",
+        "created": 8,
+        "erased": 0,
+        "verified": 1,
+        "queued": 1
+      },
+      {
+        "tick": 15,
+        "record": "SDC38-Ion4D",
+        "created": 10,
+        "erased": 0,
+        "verified": 1,
+        "queued": 0
+      },
+      {
+        "tick": 40,
+        "record": "SDC38-Ion3E",
+        "created": 36,
+        "erased": 0,
+        "verified": 1,
+        "queued": 0
+      },
+      {
+        "tick": 60,
+        "record": "SDC38-Pho2B",
+        "created": 58,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 70,
+        "record": "SDC38-Pho2D",
+        "created": 68,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 75,
+        "record": "SDC38-Pho1E",
+        "created": 74,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 80,
+        "record": "SDC38-Ion1E",
+        "created": 76,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 85,
+        "record": "SDC38-Ion3C",
+        "created": 82,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 90,
+        "record": "SDC38-Ion4C",
+        "created": 82,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 100,
+        "record": "SDC38-Pho1C",
+        "created": 96,
+        "erased": 1,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 105,
+        "record": "SDC38-Pho1C",
+        "created": 96,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 110,
+        "record": "SDC38-Ion3A",
+        "created": 106,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 115,
+        "record": "SDC38-Ion1A",
+        "created": 108,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 120,
+        "record": "SDC38-Ion4A",
+        "created": 112,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 130,
+        "record": "SDC38-Pho3C",
+        "created": 130,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 135,
+        "record": "SDC38-Pho1A",
+        "created": 134,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      }
+    ]
+  ],
+  "SDC39": [
+    [
+      {
+        "tick": 0,
+        "record": "SDC39-Ion2B",
+        "created": 0,
+        "erased": 0,
+        "verified": 0,
+        "queued": 1
+      },
+      {
+        "tick": 5,
+        "record": "SDC39-Ion4B",
+        "created": 0,
+        "erased": 0,
+        "verified": 0,
+        "queued": 1
+      },
+      {
+        "tick": 10,
+        "record": "SDC39-Ion2D",
+        "created": 4,
+        "erased": 0,
+        "verified": 1,
+        "queued": 1
+      },
+      {
+        "tick": 15,
+        "record": "SDC39-Ion4D",
+        "created": 10,
+        "erased": 0,
+        "verified": 1,
+        "queued": 0
+      },
+      {
+        "tick": 35,
+        "record": "SDC39-Ion3E",
+        "created": 32,
+        "erased": 0,
+        "verified": 1,
+        "queued": 0
+      },
+      {
+        "tick": 60,
+        "record": "SDC39-Pho2B",
+        "created": 56,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 70,
+        "record": "SDC39-Pho2D",
+        "created": 68,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 75,
+        "record": "SDC39-Ion1E",
+        "created": 72,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 80,
+        "record": "SDC39-Ion4C",
+        "created": 76,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 85,
+        "record": "SDC39-Ion3C",
+        "created": 78,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 90,
+        "record": "SDC39-Pho1E",
+        "created": 86,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      }
+    ],
+    [
+      {
+        "tick": 0,
+        "record": "SDC39-Ion2B",
+        "created": 0,
+        "erased": 0,
+        "verified": 0,
+        "queued": 1
+      },
+      {
+        "tick": 5,
+        "record": "SDC39-Ion2D",
+        "created": 4,
+        "erased": 0,
+        "verified": 1,
+        "queued": 1
+      },
+      {
+        "tick": 10,
+        "record": "SDC39-Ion4B",
+        "created": 0,
+        "erased": 0,
+        "verified": 1,
+        "queued": 1
+      },
+      {
+        "tick": 15,
+        "record": "SDC39-Ion4D",
+        "created": 10,
+        "erased": 0,
+        "verified": 1,
+        "queued": 0
+      },
+      {
+        "tick": 35,
+        "record": "SDC39-Ion3E",
+        "created": 32,
+        "erased": 0,
+        "verified": 1,
+        "queued": 0
+      },
+      {
+        "tick": 60,
+        "record": "SDC39-Pho2B",
+        "created": 56,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 70,
+        "record": "SDC39-Pho2D",
+        "created": 68,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 75,
+        "record": "SDC39-Ion1E",
+        "created": 72,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 80,
+        "record": "SDC39-Ion4C",
+        "created": 76,
+        "erased": 0,
+        "verified": 3,
+        "queued": 1
+      },
+      {
+        "tick": 85,
+        "record": "SDC39-Ion3C",
+        "created": 78,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      },
+      {
+        "tick": 90,
+        "record": "SDC39-Pho1E",
+        "created": 86,
+        "erased": 0,
+        "verified": 3,
+        "queued": 0
+      }
+    ]
+  ]
+}

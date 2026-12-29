@@ -1,0 +1,32 @@
+{
+  "trials_per_cut": 256,
+  "scenarios": [
+    [
+      "independent",
+      "iid",
+      0.05,
+      0.05
+    ],
+    [
+      "burst5",
+      "burst",
+      0.05,
+      0.8
+    ],
+    [
+      "burst10_mismatch",
+      "burst",
+      0.05,
+      0.9
+    ],
+    [
+      "iid10_mismatch",
+      "iid",
+      0.1,
+      0.1
+    ]
+  ],
+  "streams": 3,
+  "paired": true,
+  "total_trials": 8071168
+}

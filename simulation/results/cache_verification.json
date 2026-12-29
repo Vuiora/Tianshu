@@ -1,0 +1,20 @@
+{
+  "checked": 7882,
+  "returned": 6947,
+  "rejected_no_route": 935,
+  "compressed_bytes": 1506472,
+  "max_index_bytes": 113449402,
+  "negative_checks": {
+    "unknown": 1,
+    "multiple": 1,
+    "new_snapshot": 1,
+    "format": 1,
+    "wrong_policy": 1,
+    "stale_version": 1,
+    "changed_origins": 1,
+    "changed_threshold": 1,
+    "damaged_archive": 1,
+    "bad_index": 1,
+    "bad_route": 1
+  }
+}

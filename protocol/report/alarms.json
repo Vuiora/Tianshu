@@ -1,0 +1,2277 @@
+{
+ "record_count": 142,
+ "facts": {
+  "SDC02-Ion2E": {
+   "entity": "SDC02-E",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 24
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC02-Ion2E",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC02-Ion4E": {
+   "entity": "SDC02-E",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 28
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC02-Ion4E",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC02-Ion1D": {
+   "entity": "SDC02-D",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 44
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC02-Ion1D",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC02-Ion3D": {
+   "entity": "SDC02-D",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 48
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC02-Ion3D",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC02-Pho3C": {
+   "entity": "SDC02-C",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 66
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC02-Pho3C",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC02-Ion1B": {
+   "entity": "SDC02-B",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 70
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC02-Ion1B",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC02-Ion1C": {
+   "entity": "SDC02-C",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 70
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC02-Ion1C",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC02-Ion3C": {
+   "entity": "SDC02-C",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 78
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC02-Ion3C",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC02-Pho2E": {
+   "entity": "SDC02-E",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 78
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC02-Pho2E",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC02-Ion3B": {
+   "entity": "SDC02-B",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 82
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC02-Ion3B",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC02-Pho3A": {
+   "entity": "SDC02-A",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 102
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC02-Pho3A",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC02-Ion1A": {
+   "entity": "SDC02-A",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 106
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC02-Ion1A",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC02-Pho1D": {
+   "entity": "SDC02-D",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 120
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC02-Pho1D",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC02-Pho1C": {
+   "entity": "SDC02-C",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 122
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC02-Pho1C",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC02-Ion3A": {
+   "entity": "SDC02-A",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 124
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC02-Ion3A",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC02-Pho1B": {
+   "entity": "SDC02-B",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 134
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC02-Pho1B",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC02-Pho1A": {
+   "entity": "SDC02-A",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 154
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC02-Pho1A",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC02-Ion4A": {
+   "entity": "SDC02-A",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 160
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC02-Ion4A",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC02-Ion4C": {
+   "entity": "SDC02-C",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 182
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC02-Ion4C",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC05-Ion2B": {
+   "entity": "SDC05-B",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 32
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC05-Ion2B",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC05-Ion4B": {
+   "entity": "SDC05-B",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 32
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC05-Ion4B",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC05-Ion1D": {
+   "entity": "SDC05-D",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 37
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC05-Ion1D",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC05-Ion3D": {
+   "entity": "SDC05-D",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 37
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC05-Ion3D",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC05-Pho1D": {
+   "entity": "SDC05-D",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 42
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC05-Pho1D",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC05-Pho2B": {
+   "entity": "SDC05-B",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 42
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC05-Pho2B",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC05-Ion3E": {
+   "entity": "SDC05-E",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 62
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC05-Ion3E",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC05-Ion1E": {
+   "entity": "SDC05-E",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 67
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC05-Ion1E",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC05-Pho3C": {
+   "entity": "SDC05-C",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 107
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC05-Pho3C",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC05-Ion1C": {
+   "entity": "SDC05-C",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 117
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC05-Ion1C",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC05-Ion3C": {
+   "entity": "SDC05-C",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 117
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC05-Ion3C",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC05-Pho1E": {
+   "entity": "SDC05-E",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 117
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC05-Pho1E",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC05-Pho1C": {
+   "entity": "SDC05-C",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 127
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC05-Pho1C",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC05-Ion1A": {
+   "entity": "SDC05-A",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 147
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC05-Ion1A",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC05-Ion3A": {
+   "entity": "SDC05-A",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 147
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC05-Ion3A",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC05-Pho3A": {
+   "entity": "SDC05-A",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 147
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC05-Pho3A",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC05-Ion4C": {
+   "entity": "SDC05-C",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 162
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC05-Ion4C",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC05-Pho1A": {
+   "entity": "SDC05-A",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 167
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC05-Pho1A",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC05-Ion4A": {
+   "entity": "SDC05-A",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 172
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC05-Ion4A",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC05-Pho3E": {
+   "entity": "SDC05-E",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 182
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC05-Pho3E",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC05-Ion4E": {
+   "entity": "SDC05-E",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 192
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC05-Ion4E",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC07-Ion2B": {
+   "entity": "SDC07-B",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 43
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC07-Ion2B",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC07-Ion4B": {
+   "entity": "SDC07-B",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 47
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC07-Ion4B",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC07-Ion3E": {
+   "entity": "SDC07-E",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 77
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC07-Ion3E",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC07-Ion4E": {
+   "entity": "SDC07-E",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 79
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC07-Ion4E",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC07-Pho2B": {
+   "entity": "SDC07-B",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 85
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC07-Pho2B",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC07-Ion1E": {
+   "entity": "SDC07-E",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 95
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC07-Ion1E",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC07-Pho3E": {
+   "entity": "SDC07-E",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 115
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC07-Pho3E",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC07-Ion1C": {
+   "entity": "SDC07-C",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 125
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC07-Ion1C",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC07-Ion3C": {
+   "entity": "SDC07-C",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 129
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC07-Ion3C",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC07-Pho1C": {
+   "entity": "SDC07-C",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 135
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC07-Pho1C",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC07-Pho1E": {
+   "entity": "SDC07-E",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 135
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC07-Pho1E",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC07-Ion1A": {
+   "entity": "SDC07-A",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 151
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC07-Ion1A",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC07-Ion3A": {
+   "entity": "SDC07-A",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 153
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC07-Ion3A",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC07-Pho1A": {
+   "entity": "SDC07-A",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 167
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC07-Pho1A",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC10-Ion2E": {
+   "entity": "SDC10-E",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 40
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC10-Ion2E",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC10-Ion4E": {
+   "entity": "SDC10-E",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 44
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC10-Ion4E",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC10-Ion4D": {
+   "entity": "SDC10-D",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 74
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC10-Ion4D",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC10-Ion1D": {
+   "entity": "SDC10-D",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 76
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC10-Ion1D",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC10-Ion3B": {
+   "entity": "SDC10-B",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 78
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC10-Ion3B",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC10-Ion3D": {
+   "entity": "SDC10-D",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 82
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC10-Ion3D",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC10-Ion1C": {
+   "entity": "SDC10-C",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 86
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC10-Ion1C",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC10-Ion3C": {
+   "entity": "SDC10-C",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 102
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC10-Ion3C",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC10-Ion4B": {
+   "entity": "SDC10-B",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 102
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC10-Ion4B",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC10-Pho2E": {
+   "entity": "SDC10-E",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 108
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC10-Pho2E",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC10-Ion1A": {
+   "entity": "SDC10-A",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 122
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC10-Ion1A",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC10-Pho3D": {
+   "entity": "SDC10-D",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 140
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC10-Pho3D",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC10-Ion3A": {
+   "entity": "SDC10-A",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 142
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC10-Ion3A",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC10-Pho1D": {
+   "entity": "SDC10-D",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 142
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC10-Pho1D",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC10-Pho3B": {
+   "entity": "SDC10-B",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 142
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC10-Pho3B",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC10-Pho1C": {
+   "entity": "SDC10-C",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 150
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC10-Pho1C",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC10-Pho1A": {
+   "entity": "SDC10-A",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 172
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC10-Pho1A",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC33-Ion2E": {
+   "entity": "SDC33-E",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 20
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC33-Ion2E",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC33-Ion4E": {
+   "entity": "SDC33-E",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 22
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC33-Ion4E",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC33-Ion3D": {
+   "entity": "SDC33-D",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 80
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC33-Ion3D",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC33-Ion4C": {
+   "entity": "SDC33-C",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 80
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC33-Ion4C",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC33-Ion1B": {
+   "entity": "SDC33-B",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 82
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC33-Ion1B",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC33-Ion4D": {
+   "entity": "SDC33-D",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 82
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC33-Ion4D",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC33-Ion1D": {
+   "entity": "SDC33-D",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 84
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC33-Ion1D",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC33-Ion3C": {
+   "entity": "SDC33-C",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 88
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC33-Ion3C",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC33-Pho2E": {
+   "entity": "SDC33-E",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 106
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC33-Pho2E",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC33-Ion1C": {
+   "entity": "SDC33-C",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 108
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC33-Ion1C",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC33-Ion3B": {
+   "entity": "SDC33-B",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 112
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC33-Ion3B",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC33-Ion3A": {
+   "entity": "SDC33-A",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 116
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC33-Ion3A",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC33-Ion1A": {
+   "entity": "SDC33-A",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 130
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC33-Ion1A",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC33-Ion4B": {
+   "entity": "SDC33-B",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 130
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC33-Ion4B",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC33-Ion4A": {
+   "entity": "SDC33-A",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 132
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC33-Ion4A",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC33-Pho1D": {
+   "entity": "SDC33-D",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 138
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC33-Pho1D",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC33-Pho1C": {
+   "entity": "SDC33-C",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 150
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC33-Pho1C",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC33-Pho3D": {
+   "entity": "SDC33-D",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 160
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC33-Pho3D",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC33-Pho1A": {
+   "entity": "SDC33-A",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 184
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC33-Pho1A",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC33-Pho1B": {
+   "entity": "SDC33-B",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 184
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC33-Pho1B",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC33-Pho3C": {
+   "entity": "SDC33-C",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 202
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC33-Pho3C",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC35-Ion2E": {
+   "entity": "SDC35-E",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 22
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC35-Ion2E",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC35-Ion4E": {
+   "entity": "SDC35-E",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 22
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC35-Ion4E",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC35-Ion4C": {
+   "entity": "SDC35-C",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 80
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC35-Ion4C",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC35-Ion3D": {
+   "entity": "SDC35-D",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 86
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC35-Ion3D",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC35-Ion1D": {
+   "entity": "SDC35-D",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 88
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC35-Ion1D",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC35-Ion3C": {
+   "entity": "SDC35-C",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 90
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC35-Ion3C",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC35-Ion1B": {
+   "entity": "SDC35-B",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 92
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC35-Ion1B",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC35-Ion4D": {
+   "entity": "SDC35-D",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 94
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC35-Ion4D",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC35-Pho2E": {
+   "entity": "SDC35-E",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 108
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC35-Pho2E",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC35-Ion3B": {
+   "entity": "SDC35-B",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 116
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC35-Ion3B",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC35-Ion1C": {
+   "entity": "SDC35-C",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 120
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC35-Ion1C",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC35-Ion3A": {
+   "entity": "SDC35-A",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 126
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC35-Ion3A",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC35-Ion4B": {
+   "entity": "SDC35-B",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 132
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC35-Ion4B",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC35-Pho1C": {
+   "entity": "SDC35-C",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 134
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC35-Pho1C",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC35-Ion1A": {
+   "entity": "SDC35-A",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 138
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC35-Ion1A",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC35-Ion4A": {
+   "entity": "SDC35-A",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 138
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC35-Ion4A",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC35-Pho1D": {
+   "entity": "SDC35-D",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 142
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC35-Pho1D",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC35-Pho1B": {
+   "entity": "SDC35-B",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 150
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC35-Pho1B",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC35-Pho3D": {
+   "entity": "SDC35-D",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 154
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC35-Pho3D",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC35-Pho1A": {
+   "entity": "SDC35-A",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 160
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC35-Pho1A",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC35-Pho3B": {
+   "entity": "SDC35-B",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 186
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC35-Pho3B",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC35-Pho3C": {
+   "entity": "SDC35-C",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 186
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC35-Pho3C",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC38-Ion4B": {
+   "entity": "SDC38-B",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 37
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC38-Ion4B",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC38-Ion2B": {
+   "entity": "SDC38-B",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 39
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC38-Ion2B",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC38-Ion2D": {
+   "entity": "SDC38-D",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 45
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC38-Ion2D",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC38-Ion4D": {
+   "entity": "SDC38-D",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 47
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC38-Ion4D",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC38-Ion3E": {
+   "entity": "SDC38-E",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 73
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC38-Ion3E",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC38-Pho2B": {
+   "entity": "SDC38-B",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 95
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC38-Pho2B",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC38-Pho2D": {
+   "entity": "SDC38-D",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 105
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC38-Pho2D",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC38-Pho1E": {
+   "entity": "SDC38-E",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 111
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC38-Pho1E",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC38-Ion1E": {
+   "entity": "SDC38-E",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 113
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC38-Ion1E",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC38-Ion3C": {
+   "entity": "SDC38-C",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 119
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC38-Ion3C",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC38-Ion4C": {
+   "entity": "SDC38-C",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 119
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC38-Ion4C",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC38-Pho1C": {
+   "entity": "SDC38-C",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 133
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC38-Pho1C",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC38-Ion3A": {
+   "entity": "SDC38-A",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 143
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC38-Ion3A",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC38-Ion1A": {
+   "entity": "SDC38-A",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 145
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC38-Ion1A",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC38-Ion4A": {
+   "entity": "SDC38-A",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 149
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC38-Ion4A",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC38-Pho3C": {
+   "entity": "SDC38-C",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 167
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC38-Pho3C",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC38-Pho1A": {
+   "entity": "SDC38-A",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 171
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC38-Pho1A",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC39-Ion2B": {
+   "entity": "SDC39-B",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 34
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC39-Ion2B",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC39-Ion4B": {
+   "entity": "SDC39-B",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 34
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC39-Ion4B",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC39-Ion2D": {
+   "entity": "SDC39-D",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 38
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC39-Ion2D",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC39-Ion4D": {
+   "entity": "SDC39-D",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 44
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC39-Ion4D",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC39-Ion3E": {
+   "entity": "SDC39-E",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 66
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC39-Ion3E",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC39-Pho2B": {
+   "entity": "SDC39-B",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 90
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC39-Pho2B",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC39-Pho2D": {
+   "entity": "SDC39-D",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 102
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC39-Pho2D",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC39-Ion1E": {
+   "entity": "SDC39-E",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 106
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC39-Ion1E",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC39-Ion4C": {
+   "entity": "SDC39-C",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 110
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC39-Ion4C",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC39-Ion3C": {
+   "entity": "SDC39-C",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Ion",
+    "unit": "s",
+    "t": 112
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC39-Ion3C",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  },
+  "SDC39-Pho1E": {
+   "entity": "SDC39-E",
+   "state": "reported",
+   "name": "烟感激活记录",
+   "feature": {
+    "mechanism": "Pho",
+    "unit": "s",
+    "t": 120
+   },
+   "evidence": {
+    "file": "Activation_Times.csv",
+    "column": "SDC39-Pho1E",
+    "record": 1
+   },
+   "rule": "retrospective_record_only"
+  }
+ }
+}

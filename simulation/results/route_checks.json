@@ -1,0 +1,10 @@
+{
+  "layouts": 20,
+  "nominal": 20,
+  "feasible": 6947,
+  "rejected": 935,
+  "min_separation": 0.8,
+  "min_clearance": 0.3896446609406726,
+  "total_revised_edges": 7783028,
+  "covered_per_replay_sum": 5466884
+}

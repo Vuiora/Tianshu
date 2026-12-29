@@ -1,0 +1,9 @@
+trial,group,n_locations,first_label,first_location_s,second_label,wait_record_s,second_location_label,second_location_s,wait_second_location_s,other_type_label,wait_other_type_s,wait_same_site_other_type_s
+SDC02,chair_living,5,SDC02-Ion2E,24,SDC02-Ion4E,4,SDC02-Ion1D,44,20,SDC02-Pho3C,42,54
+SDC05,mattress_bedroom,5,SDC05-Ion2B,32,SDC05-Ion4B,0,SDC05-Ion1D,37,5,SDC05-Pho1D,10,10
+SDC07,mattress_bedroom,4,SDC07-Ion2B,43,SDC07-Ion4B,4,SDC07-Ion3E,77,34,SDC07-Pho2B,42,42
+SDC10,chair_living,5,SDC10-Ion2E,40,SDC10-Ion4E,4,SDC10-Ion4D,74,34,SDC10-Pho2E,68,68
+SDC33,chair_living,5,SDC33-Ion2E,20,SDC33-Ion4E,2,SDC33-Ion3D,80,60,SDC33-Pho2E,86,86
+SDC35,chair_living,5,SDC35-Ion2E,22,SDC35-Ion4E,0,SDC35-Ion4C,80,58,SDC35-Pho2E,86,86
+SDC38,mattress_bedroom,5,SDC38-Ion4B,37,SDC38-Ion2B,2,SDC38-Ion2D,45,8,SDC38-Pho2B,58,58
+SDC39,mattress_bedroom,4,SDC39-Ion2B,34,SDC39-Ion4B,0,SDC39-Ion2D,38,4,SDC39-Pho2B,56,56

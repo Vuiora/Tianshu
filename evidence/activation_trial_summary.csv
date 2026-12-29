@@ -1,0 +1,9 @@
+trial,group,n_ion,n_photo,min_ion,min_photo,delta_min
+SDC02,chair_living,12,7,24,66,42
+SDC05,mattress_bedroom,13,8,32,42,10
+SDC07,mattress_bedroom,9,5,43,85,42
+SDC10,chair_living,11,6,40,108,68
+SDC33,chair_living,14,7,20,106,86
+SDC35,chair_living,14,8,22,108,86
+SDC38,mattress_bedroom,11,6,37,95,58
+SDC39,mattress_bedroom,8,3,34,90,56
