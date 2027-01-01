@@ -2,6 +2,12 @@
 
 [English](README.md) · [总体架构与质量账](docs/system.zh-CN.md) · [试验与失效分析](docs/experiments.md) · [开源协议](LICENSE)
 
+**天枢灵感雷达**　运行 `python -m tianshu.ideas --open` 查看[本机看板](http://127.0.0.1:8766/)，录入灵感、匹配公开项目、跟踪提交和版本发布。[每日搜集与 OpenRouter 配置](docs/ideas.zh-CN.md)
+
+**当前 MVP · 定点呼叫无人机**　运行 `python -m tianshu.station`，打开[呼叫点](http://127.0.0.1:8765/)和[值班台](http://127.0.0.1:8765/desk)。一个按钮对应一个固定目的地。仅模拟请求、接单、到点和返程。[试用与点位配置](docs/station.zh-CN.md)
+
+**应用示例 · 实验室巡检**　离场检查和异常交接。[试点方案](docs/lab-inspection.zh-CN.md) · [离线检查表](docs/lab-inspection.html)（下载后用浏览器打开）
+
 **CNC 首件接手**　[复制完整委托 Prompt](docs/cnc-handoff-prompt.zh-CN.md) · [下载 L2 R1 车间包](https://raw.githubusercontent.com/Vuiora/Tianshu/main/manufacturing/L2-R1/Tianshu-U13-L2-R1.zip) · [校验与检验记录](manufacturing/L2-R1/README.md)
 
 在仓库根目录运行 `python -B tools/check_cnc.py --prepare`，可核对 15 对图模并在本机生成 206 项首检工作表。仅限断电、离机、无载试样。U14c 的仿真结果不会改动加工图或签发实物许可。

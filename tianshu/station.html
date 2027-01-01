@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f3f7f9">
+<link rel="icon" href="data:,">
+<title>定点呼叫 · 天枢</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#132e41;--sub:#526b7a;--line:#dae5ea;--blue:#1261cc;--teal:#08786d;--paper:#fff}
+body{color:var(--ink);background:#f3f7f9;margin:0;font:15px/1.55 system-ui,"Microsoft YaHei",sans-serif}
+h1,h2,p{margin:0}
+h1{font-size:clamp(32px,4vw,46px);line-height:1.25;letter-spacing:-.035em;margin:12px 0;font-weight:730;overflow-wrap:anywhere}
+h2{font-size:18px;letter-spacing:-.02em}
+button,input{font:inherit;color:inherit}
+button,a{touch-action:manipulation}
+button,summary{cursor:pointer}
+button{border:0;background:none}
+button:disabled{cursor:default}
+button:focus-visible,a:focus-visible,summary:focus-visible,input:focus{outline:3px solid #489cdd;outline-offset:3px}
+button,nav a{transition:background .16s,box-shadow .16s,transform .16s}
+a{color:var(--blue);text-decoration:none}
+svg{flex:none;vertical-align:middle}
+.icon{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+[hidden]{display:none!important}
+.wrap{width:min(1080px,92%);margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line)}
+.header,.row,.brand,nav,.actions,.tag,summary,.status,.legend{display:flex;align-items:center}
+.header,.row,summary{justify-content:space-between;gap:14px}
+.header{min-height:76px}
+.brand{gap:11px;font-size:20px;font-weight:780;letter-spacing:.05em}
+.mark{background:#144fbc;color:white;width:37px;height:37px;border-radius:12px;padding:6px}
+.brand small{font-size:15px;color:var(--sub);font-weight:500;border-left:1px solid var(--line);padding-left:14px;letter-spacing:.02em}
+nav{border-radius:13px;padding:4px;background:#eef3f7;gap:3px}
+nav a{font-size:14px;line-height:24px;padding:6px 17px;color:var(--sub);font-weight:600;border-radius:10px}
+nav a[aria-current]{background:white;color:#154f9d;box-shadow:0 1px 4px #19344c1a}
+nav a:hover{color:var(--blue)}
+nav svg{margin-right:6px}
+.subtle{color:var(--sub);font-size:14px}
+.context{padding:24px 2px 16px}
+.tag,.status,.legend{gap:8px;font-size:14px}
+.tag{font-weight:600;color:#375b71}
+.status::before{content:"";height:8px;width:8px;border-radius:50%;background:currentColor}
+.status{color:var(--teal)}
+.status.offline{color:var(--sub)}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:23px;box-shadow:0 5px 15px #203a5412}
+.hero{display:grid;grid-template-columns:43% 57%;overflow:hidden}
+.left{padding:38px 38px 36px;align-self:center;min-width:0}
+.badge{display:inline-flex;align-items:center;gap:6px;border-radius:8px;font-size:14px;font-weight:620;color:#185b9c;background:#eaf4ff;padding:5px 10px;max-width:100%;overflow-wrap:anywhere}
+.badge b{font:650 15px/1.4 ui-monospace,Consolas,monospace}
+#hint{color:var(--sub);font-size:16px;min-height:50px;overflow-wrap:anywhere}
+.actions{gap:10px;margin-top:24px}
+.main,.alt{min-height:54px;border-radius:14px;display:flex;align-items:center;justify-content:center;gap:11px;font-size:17px;font-weight:650;padding:12px 16px}
+.main{background:linear-gradient(120deg,#176bdf,#1757c8);color:white;box-shadow:0 4px 0 #114999,0 8px 18px #135ec925;flex:1}
+.main:hover:enabled{background:#1359c1;transform:translateY(-1px)}
+.main:active:enabled{transform:translateY(3px);box-shadow:0 1px 0 #114999}
+.main:disabled,.alt:disabled{background:#e5edf4;color:#4d6479;box-shadow:none}
+#call{min-height:76px;font-size:23px;letter-spacing:.04em;border-radius:18px}
+#call svg{width:35px;height:35px}
+.alt{background:#eef3f8;color:#284968}
+.alt:hover:enabled{background:#ddebf9}
+#secondary{width:100%;font-size:14px;font-weight:500;margin-top:14px;color:var(--sub)}
+#secondary a{margin-left:4px;font-weight:630}
+#info{background:#edf3fb;border-radius:12px;color:#204e81;padding:10px 15px;font-size:14px;margin-bottom:12px}
+.map{position:relative;isolation:isolate;overflow:hidden;display:grid;align-items:center;min-width:0;min-height:348px;background:#dfede9}
+.scene{display:block;width:100%;height:100%;position:absolute;inset:0}
+.nodes{position:relative;aspect-ratio:580/350;width:100%;pointer-events:none}
+.markname{position:absolute;transform:translateX(-50%);max-width:39%;padding:5px 11px;border-radius:9px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:white;box-shadow:0 3px 12px #132c5620;font-size:14px;font-weight:700}
+#home{top:73%;left:22%;color:#135a57}
+#destination{left:76%;bottom:76%;background:#144cb1;color:white}
+.legend{position:absolute;bottom:14px;right:16px;background:#fffffff0;border-radius:7px;color:#435c68;padding:4px 9px;font-size:12px;box-shadow:0 1px 6px #203a5410}
+.legend::before{content:"";width:23px;border-top:2px dashed #1162bd}
+.progress{margin-top:20px;padding:25px 34px 28px}
+#stateText{display:flex;align-items:center;gap:10px}
+#phase{border-radius:8px;color:#21609f;background:#e9f3ff;padding:4px 10px;font-size:14px;font-weight:600}
+#meta{font:14px ui-monospace,Consolas,monospace;color:var(--sub)}
+ol{display:flex;list-style:none;padding:0;margin:26px 0 0}
+li{position:relative;flex:1;text-align:center;color:#576e80;font-size:14px}
+li:before{content:"";background:#e4ebf0;position:absolute;left:-50%;top:14px;height:2px;width:100%}
+li:first-child:before{display:none}
+.step{display:grid;place-items:center;position:relative;z-index:1;border-radius:50%;width:30px;height:30px;background:#edf2f6;margin:0 auto 9px;font-size:14px;font-weight:650;box-shadow:0 0 0 5px white}
+li.done .step{background:#daefe9;color:#08786d}
+li.done:before,li.now:before{background:#9dd4cf}
+li.now .step{background:#1464d2;color:white;box-shadow:0 0 0 5px #dcecff}
+li.done{color:#16655f}
+li.now{color:#1257ab;font-weight:650}
+#remark{overflow-wrap:anywhere;background:#f0f5f8;padding:12px;margin-top:15px;border-radius:10px}
+details{margin:21px 0 12px;padding:0 5px}
+summary{font-size:15px;font-weight:600;min-height:44px;justify-content:flex-start;gap:9px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary .arrow{margin-left:auto}
+details[open] .arrow{transform:rotate(180deg)}
+#history{border-radius:13px;background:white}
+.entry{padding:14px 20px;border-bottom:1px solid #edf2f4;display:grid;grid-template-columns:1fr 1.5fr 1fr 2fr;align-items:center;gap:10px;font-size:14px;overflow-wrap:anywhere}
+.entry span{color:var(--sub)}
+footer{text-align:center;padding:10px 0 25px;color:#637582;font-size:13px}
+dialog{border:0;border-radius:20px;max-width:min(440px,92vw);width:100%;padding:24px;color:var(--ink);box-shadow:0 10px 45px #203a5422}
+dialog::backdrop{background:#122e4a55}
+dialog label{display:block;margin:12px 0 7px}
+dialog input{width:100%;border:1px solid #b1c3ce;border-radius:9px;padding:10px;font-size:16px}
+@media(max-width:960px){.left{padding:30px 24px}.hero{grid-template-columns:45% 55%}.map{min-height:316px}}
+@media(max-width:740px){
+  .wrap{width:min(94%,540px)}.header{min-height:66px}.brand{gap:8px;font-size:18px}.brand small{display:none}
+  nav a{padding:5px 11px;font-size:14px}.context{padding:15px 2px 12px;gap:6px}
+  .status,.tag{font-size:13px;gap:6px}.panel{border-radius:18px}
+  .hero{display:flex;flex-direction:column}.left{padding:21px 21px 23px;width:100%}
+  h1{margin:8px 0}#hint{font-size:15px;min-height:0}
+  .actions{margin-top:18px}#call{min-height:66px;font-size:21px}
+  .map{min-height:0;display:block}.nodes{aspect-ratio:580/312}.markname{font-size:12px;padding:4px 8px}
+  .legend{right:9px;bottom:8px;font-size:11px}
+  .progress{margin-top:14px;padding:18px 12px}.progress .row{padding:0 4px;gap:5px;flex-wrap:wrap}
+  h2{font-size:16px}#meta{font-size:12px}#phase{font-size:13px}
+  li{font-size:12px}ol{margin-top:19px}.step{width:25px;height:25px;font-size:12px}li:before{top:12px}
+  details{margin-top:12px}.entry{grid-template-columns:1fr 1.5fr;gap:5px;padding:11px 13px}
+}
+@media(max-width:360px){nav svg{display:none}.tag .icon{display:none}.progress{padding:15px 4px}.left{padding:16px}.status,.tag{font-size:12px}.progress .row{padding:0 8px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <defs>
+    <symbol id="drone" viewBox="0 0 32 32">
+      <circle cx="7" cy="7" r="5"/><circle cx="25" cy="7" r="5"/>
+      <circle cx="7" cy="25" r="5"/><circle cx="25" cy="25" r="5"/>
+      <path d="M7 7l7 7m4 4 7 7M7 25l7-7m4-4 7-7"/><rect x="13" y="12" width="6" height="8" rx="2"/>
+    </symbol>
+    <symbol id="pin" viewBox="0 0 24 24">
+      <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/>
+    </symbol>
+    <symbol id="monitor" viewBox="0 0 24 24">
+      <rect x="2" y="3" width="20" height="14" rx="3"/><path d="M8 21h8m-4-4v4"/>
+    </symbol>
+  </defs>
+</svg>
+<header>
+  <div class="wrap header">
+    <div class="brand">
+      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M1 10 30 1 20 31l-5-13 8-10-11 8z"/><path fill="#86dacf" d="m3 25 9-5-4 9z"/></svg>
+      天枢<small>定点呼叫</small>
+    </div>
+    <nav aria-label="切换视角">
+      <a href="/" id="stationTab"><svg class="icon"><use href="#pin"/></svg>呼叫点</a>
+      <a href="/desk" id="deskTab"><svg class="icon"><use href="#monitor"/></svg>值班台</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <div class="row context">
+    <span class="tag"><svg class="icon"><use href="#drone"/></svg>本机模拟 · 未连接实机</span>
+    <span id="connection" class="status offline" role="status">正在连接</span>
+  </div>
+  <p id="info" role="alert" hidden></p>
+  <section class="panel hero">
+    <div class="left">
+      <span class="badge"><svg class="icon"><use href="#pin"/></svg>固定点位 <b id="code">—</b></span>
+      <h1 id="point">正在加载点位</h1>
+      <p id="hint"></p>
+      <div class="actions" id="actions">
+        <button class="main" id="call" data-action="call" disabled><svg class="icon"><use href="#drone"/></svg><span id="callText">呼叫无人机</span></button>
+        <button class="main" data-action="accept" hidden>接单并模拟出发</button>
+        <button class="alt" data-action="decline" hidden>退回</button>
+        <button class="alt" data-action="cancel" hidden>取消呼叫</button>
+        <button class="alt" data-action="stop" hidden>中止模拟</button>
+      </div>
+      <p id="secondary" hidden>演示时可<a href="/desk" target="_blank" rel="noopener">另开值班台接单 ↗</a></p>
+    </div>
+    <div class="map">
+      <svg class="scene" viewBox="0 0 580 350" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <pattern id="grid" patternUnits="userSpaceOnUse" width="28" height="28">
+            <path d="M28 0H0V28" fill="none" stroke="#bcdbd2" stroke-width=".8"/>
+          </pattern>
+          <g id="trees">
+            <circle r="9" cy="4" cx="2" fill="#8bb6a6" opacity=".6"/>
+            <circle r="9" fill="#96c9ad"/><circle r="6.7" cx="-1" cy="-2" fill="#b1dbbe"/>
+          </g>
+          <g id="alley">
+            <use href="#trees" x="0"/><use href="#trees" x="25"/><use href="#trees" x="50"/><use href="#trees" x="75"/>
+          </g>
+          <g id="building" stroke-linejoin="round">
+            <path d="M5 14h89v42H5z" fill="#b1c4c7" opacity=".52"/>
+            <path d="M0 6h89v42H0z" fill="#adc1cc"/>
+            <path d="M0 0h89v42H0z" stroke="#c5d6de" stroke-width="2" fill="#fafcfc"/>
+            <path d="M6 6h77v30H6z" fill="#e3ecf1"/>
+            <path d="M11 10h15v8H11zM11 21h15v8H11z" fill="#c1d2de"/>
+            <path d="M51 11h24v17H51z" fill="#d4e2e8"/>
+          </g>
+          <path id="roads" d="M-130 152H760M359 -200V500M157 -150V550M-160 294H700M-160 35H700M-20 -200V480"/>
+        </defs>
+        <path fill="#dcece6" d="M-100-110h800v600h-800z"/>
+        <path fill="url(#grid)" d="M-100-110h800v600h-800z"/>
+        <g transform="rotate(-15 290 175)">
+          <path d="M187 177h141v94H187zM379 56h130v77H379zM-152-90H-42V128h-110zM11 195h111v75H11z" fill="#c0e3d1"/>
+          <use href="#roads" stroke="#cadfdc" stroke-width="29"/>
+          <use href="#roads" stroke="#fcfdfc" stroke-width="23"/>
+          <use href="#roads" stroke="#cfdfe0" stroke-width="1.4" stroke-dasharray="9 6"/>
+          <use href="#building" x="8" y="64"/><use href="#building" transform="translate(50 113) scale(.82 .52)"/>
+          <use href="#building" transform="translate(192 68) scale(1.49 1.28)"/>
+          <use href="#building" transform="translate(189 320) scale(1.57 1.7)"/>
+          <use href="#building" transform="translate(26 322) scale(1.08 1.4)"/>
+          <use href="#building" transform="translate(388 184) scale(.95 1.1)"/>
+          <use href="#building" transform="translate(386 243) scale(.98 .58)"/>
+          <use href="#building" transform="translate(340 -62) scale(-1.6 1.55)"/>
+          <use href="#building" transform="translate(380 -31) scale(1.2 1.12)"/>
+          <use href="#building" transform="translate(-56 86) rotate(90)"/>
+          <use href="#alley" x="5" y="7"/><use href="#alley" x="79" y="7"/>
+          <use href="#alley" x="205" y="14"/><use href="#alley" x="391" y="57"/>
+          <use href="#alley" x="395" y="130"/><use href="#alley" x="216" y="264"/>
+          <use href="#alley" x="13" y="266"/><use href="#alley" x="195" y="181"/>
+          <use href="#alley" transform="translate(330 188) rotate(90)"/>
+          <use href="#alley" transform="translate(16 193) rotate(90)"/>
+          <use href="#alley" transform="translate(384 318) rotate(90)"/>
+          <use href="#alley" transform="translate(497 168) rotate(90)"/>
+          <path d="M194 214h77v48" stroke="#fff" stroke-width="9" fill="none"/>
+          <circle cx="277" cy="221" r="20" fill="#8ac9dc" stroke="white" stroke-width="5"/>
+          <path d="M580-122Q446 21 548 193T495 515H808V-130Z" fill="#a9dceb" stroke="#c6e6d6" stroke-width="32"/>
+          <path d="M581-125Q437 23 535 197T488 510" fill="none" stroke="#fff" stroke-width="5"/>
+          <path d="M494 152h256" stroke="#b8d1d7" stroke-width="33"/><path d="M494 152h256" stroke="#fff" stroke-width="24"/>
+        </g>
+      </svg>
+      <div class="nodes">
+        <svg width="100%" height="100%" viewBox="0 0 580 350" preserveAspectRatio="none" style="position:absolute;inset:0" aria-hidden="true">
+          <path d="M128 222 441 125" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+          <path d="M128 222 441 125" stroke="#2370dc" stroke-width="4.5" stroke-dasharray="10 8" stroke-linecap="round"/>
+          <circle cx="128" cy="222" r="25" fill="#14776e" stroke="white" stroke-width="4"/>
+          <path d="M120 211v22m16-22v22m-16-11h16" fill="none" stroke="white" stroke-width="4" stroke-linecap="round"/>
+          <g transform="translate(441 125)">
+            <circle r="42" fill="#0665f5" opacity=".12"/><circle r="29" fill="#1264d9" opacity=".25"/>
+            <circle r="17" fill="#1462db" stroke="#fff" stroke-width="4"/><circle r="5" fill="#fff"/>
+          </g>
+          <g id="aircraft" transform="translate(128 222)" style="transition:transform .72s linear" visibility="hidden">
+            <circle r="29" fill="#fff" stroke="#1964cc" stroke-width="2.5"/>
+            <use href="#drone" x="-21" y="-21" width="42" height="42" stroke="#144884" fill="none" stroke-width="2"/>
+          </g>
+        </svg>
+        <span class="markname" id="home"></span><span class="markname" id="destination"></span>
+      </div>
+      <div class="legend">模拟路线示意</div>
+    </div>
+  </section>
+  <section class="panel progress">
+    <div class="row">
+      <div id="stateText"><h2>任务进度</h2><span id="phase" role="status">—</span></div>
+      <span id="meta"></span>
+    </div>
+    <ol id="timeline">
+      <li><span class="step">1</span>发起呼叫</li>
+      <li><span class="step">2</span>确认出发</li>
+      <li><span class="step">3</span>到达点位</li>
+      <li><span class="step">4</span>返回机巢</li>
+      <li><span class="step">5</span>任务结束</li>
+    </ol>
+    <p id="remark" hidden></p>
+  </section>
+  <details>
+    <summary>
+      <svg class="icon" viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 1 7M12 7v5l3 2"/></svg>
+      最近呼叫<span class="subtle" id="count"></span>
+      <svg class="icon arrow" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
+    </summary>
+    <div id="history"></div>
+  </details>
+</main>
+<footer>仅供流程演示，不会启动无人机。紧急情况请联系现场值班人员。</footer>
+<dialog id="reason">
+  <form id="noteForm">
+    <h2 id="reasonTitle"></h2>
+    <label for="note">给呼叫人的说明</label>
+    <input id="note" maxlength="120" required placeholder="填写原因或下一步建议" autocomplete="off">
+    <div class="actions">
+      <button class="alt" type="button" id="close">返回</button>
+      <button class="main">确认</button>
+    </div>
+  </form>
+</dialog>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const desk = location.pathname === '/desk';
+$(desk ? 'deskTab' : 'stationTab').setAttribute('aria-current','page');
+const titles = {
+  idle:'等待呼叫', waiting:'等待接单', outbound:'模拟前往', onsite:'模拟到达',
+  returning:'模拟返程', done:'模拟完成', declined:'已退回', stopped:'已中止', cancelled:'已取消'
+};
+const sequence = ['waiting','outbound','onsite','returning','done'];
+const pad = n => String(n).padStart(2,'0');
+const time = ms => new Date(ms).toTimeString().slice(0,8);
+const buttons = [...document.querySelectorAll('[data-action]')];
+let data, online=false, saving=false, fetching=false, revision=0, pendingDialog=null;
+let historyKey='', boundPoint=null, changed=false, lastTap=-Infinity;
+
+function historyList(rows) {
+  const key=JSON.stringify(rows);
+  if (key===historyKey) return;
+  historyKey=key;
+  $('count').textContent=rows.length ? '· '+rows.length+' 条' : '';
+  const box=$('history');
+  box.replaceChildren();
+  if (!rows.length) {
+    const p=document.createElement('p');
+    p.style.padding='16px';
+    p.textContent='这个点位还没有呼叫记录。';
+    box.append(p);
+  }
+  rows.forEach(row=>{
+    const date=new Date(row.created);
+    const line=document.createElement('div');
+    line.className='entry';
+    const values=[row.id,pad(date.getMonth()+1)+'/'+pad(date.getDate())+' '+time(row.created),
+      titles[row.phase],row.note || (row.accepted ? time(row.accepted)+' 接单' : '未接单')];
+    values.forEach((value,i)=>{
+      const cell=document.createElement(i===0?'strong':'span');
+      cell.textContent=value;
+      line.append(cell);
+    });
+    box.append(line);
+  });
+}
+
+function message(text) {
+  $('info').textContent=text;
+  $('info').hidden=!text;
+}
+
+function render() {
+  $('connection').classList.toggle('offline',!online);
+  $('connection').textContent=changed ? '点位已更改' : online ? '本机服务已连接' : '本机服务未连接';
+  if (!data) return;
+  const {current:job,now,point,history}=data;
+  const phase=job?.phase || 'idle';
+  const step=sequence.indexOf(phase);
+  const active=step>=0 && step<4;
+  const flying=!!job?.next;
+  const seconds=flying ? Math.max(0,Math.ceil((job.next-now)/1000)) : 0;
+  const hints={
+    idle:desk?'当前没有待接任务。收到呼叫后，在这里确认或退回。':'想看清高处或遮挡区域？按一下，向值班台请求空中查看。',
+    waiting:desk?'收到本站呼叫。确认后将演示从机巢出发、抵达点位和返程。':'请求已送达本机值班台，正在等待值班员确认。',
+    outbound:'已接单，模拟飞往本站。约 '+seconds+' 秒后到达。',
+    onsite:'已模拟到达。停留 '+seconds+' 秒后返程，本次不采集影像。',
+    returning:'模拟任务正在返程，约 '+seconds+' 秒后回到机巢。',
+    done:'模拟往返已完成，本站可以再次呼叫。',
+    cancelled:'呼叫已取消，没有派出任务。',
+    declined:'值班员已退回本次呼叫，请查看说明。',
+    stopped:'值班员已中止模拟，请查看说明。'
+  };
+  $('point').textContent=point.name;
+  $('code').textContent=point.id;
+  $('home').textContent=point.base;
+  $('home').title=point.base;
+  $('destination').textContent=point.name;
+  $('destination').title=point.name;
+  document.title=(desk?'值班台':'定点呼叫')+' · '+point.name+' · 天枢';
+  $('hint').textContent=online ? hints[phase] : '无法确认最新进度。连接恢复前，系统不会发出新的请求。';
+  const label=online ? titles[phase] : '信息待刷新';
+  if ($('phase').textContent!==label) $('phase').textContent=label;
+  $('meta').textContent=job ? job.id+' · '+time(job.created) : '';
+  $('remark').hidden=!job?.note;
+  $('remark').textContent=job?.note ? '值班员说明 · '+job.note : '';
+  $('secondary').hidden=desk || phase!=='waiting';
+  const allowed=desk ? (phase==='waiting'?['accept','decline']:flying?['stop']:[]) :
+    (phase==='waiting'?['cancel']:active?[]:['call']);
+  $('actions').hidden=!allowed.length;
+  for (const button of buttons) {
+    button.hidden=!allowed.includes(button.dataset.action);
+    button.disabled=!online || saving;
+  }
+  $('callText').textContent=saving?'正在发送…':job?'再次呼叫无人机':'呼叫无人机';
+  [...$('timeline').children].forEach((item,i)=>{
+    const past=step>i || phase==='done' || (job && step<0 && (i===0 || i===1 && job.accepted));
+    item.className=past?'done':step===i?'now':'';
+    item.firstElementChild.textContent=past?'✓':i+1;
+  });
+  const progress=flying ? Math.max(0,Math.min(1,(now-job.updated)/(job.next-job.updated))) : 0;
+  const position=phase==='outbound' ? progress : phase==='returning' ? 1-progress : phase==='onsite' ? 1 : 0;
+  $('aircraft').setAttribute('visibility',flying && online?'visible':'hidden');
+  $('aircraft').setAttribute('transform','translate('+(128+313*position)+' '+(222-97*position)+')');
+  historyList(history);
+}
+
+function applyState(snapshot) {
+  const {id,name,base}=snapshot.point;
+  const identity=JSON.stringify([id,name,base]);
+  if (boundPoint && boundPoint!==identity) {
+    changed=true;
+    online=false;
+    message('点位配置已变更，请刷新页面后核对新的点位。');
+    return;
+  }
+  boundPoint=identity;
+  data=snapshot;
+  online=true;
+}
+
+async function request(path,body) {
+  const controller=new AbortController();
+  const timer=setTimeout(()=>controller.abort(),4000);
+  try {
+    const response=await fetch(path,{
+      method:body?'POST':'GET',
+      headers:body?{'Content-Type':'application/json'}:{},
+      body:body?JSON.stringify(body):undefined,signal:controller.signal
+    });
+    const snapshot=await response.json();
+    if (!response.ok) throw Object.assign(new Error(snapshot.error),{status:response.status});
+    return snapshot;
+  } finally { clearTimeout(timer); }
+}
+
+async function refresh() {
+  if (saving || fetching || changed) return;
+  const version=revision, previous=data;
+  fetching=true;
+  try {
+    const snapshot=await request('/api/state');
+    if (version!==revision) return;
+    if (!online) message('');
+    if (online && !snapshot.current?.next && JSON.stringify(data.point)===JSON.stringify(snapshot.point)
+        && JSON.stringify(data.history)===historyKey) return;
+    applyState(snapshot);
+  } catch {
+    if (version!==revision) return;
+    online=false;
+    message('暂时无法连接本机服务，正在重新核对状态。');
+  } finally {
+    fetching=false;
+    if (version===revision && (data!==previous || !online)) render();
+  }
+}
+
+async function send(action, id, note='') {
+  if (!online || saving || changed) return;
+  if (id && data.current?.id!==id) {
+    message('原任务已变化，请核对当前任务。');
+    return;
+  }
+  saving=true;
+  revision++;
+  message('');
+  render();
+  try {
+    const snapshot=action==='call' ?
+      await request('/api/call',{requestId:crypto.randomUUID(),point:data.point}) :
+      await request('/api/action',{action,id,note});
+    applyState(snapshot);
+  } catch (err) {
+    online=false;
+    message(err.status ? err.message : '尚未确认操作是否送达，请等待同步，勿重复提交。');
+  } finally {
+    saving=false;
+    render();
+  }
+}
+for (const button of buttons) button.onclick=event=>{
+  // An immediate second tap may hit the control that replaced the primary button.
+  if (event.detail && performance.now()-lastTap<500) return;
+  lastTap=performance.now();
+  const action=button.dataset.action;
+  const id=data.current?.id;
+  if (action==='stop' || action==='decline') {
+    pendingDialog={action,id};
+    $('reasonTitle').textContent=(action==='stop'?'中止模拟':'退回呼叫')+' · '+id;
+    $('note').value='';
+    $('reason').showModal();
+    $('note').focus();
+  } else send(action,action==='call'?null:id);
+};
+$('close').onclick=()=>$('reason').close();
+$('noteForm').onsubmit=event=>{
+  event.preventDefault();
+  const note=$('note').value.trim();
+  if (!note) return $('note').focus();
+  $('reason').close();
+  send(pendingDialog.action,pendingDialog.id,note);
+};
+$('call').hidden=desk;
+refresh();
+setInterval(refresh,850);
+document.addEventListener('visibilitychange',()=>{if (!document.hidden) refresh();});
+</script>
+</body>
+</html>

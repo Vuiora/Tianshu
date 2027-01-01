@@ -24,6 +24,7 @@ include-package-data = false
 package-dir = {"tianshu.inputs" = "inputs", "tianshu.results" = "results"}
 
 [tool.setuptools.package-data]
+"tianshu" = ["station.html", "ideas.html", "ideas.css", "ideas.js", "idea_seed.json", "quad.svg"]
 "tianshu.inputs" = [
   "anchors.json", "arm.xml", "control.json", "fixed.json", "initial.json",
   "link_profiles.json", "mass.csv", "members.csv", "original.csv",

@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>离场检查 · 天枢实验室巡检</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172b3f;--muted:#53687c;--line:#dde5eb;--brand:#066962;--warm:#9f490e}
+body{margin:0;background:#f2f6f7;color:var(--ink);font:15px/1.55 system-ui,"Microsoft YaHei",sans-serif}
+main,footer>div{width:min(900px,94%);margin:auto}
+header,.row,.actions,.title,.head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding:22px 0 18px;border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;font-weight:700;gap:10px;font-size:17px}
+.logo svg{background:var(--brand);border-radius:10px;padding:5px;color:white}
+small,.muted,.rule{color:var(--muted);font-size:14px}
+h1,h2,p{margin:0}
+h1{font-size:30px;letter-spacing:.02em}
+h2{font-size:17px}
+.head{padding:22px 0 14px}
+.bar{width:116px;height:6px;background:#d6e3e3;border-radius:6px;overflow:hidden;margin-top:5px}
+#fill{background:var(--brand);height:100%;width:0}
+.meta,.fields,.edit{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.meta{margin-bottom:18px}
+label{display:block;font-size:13px;font-weight:600;color:var(--muted);min-width:0}
+input,button{font:inherit;color:inherit;border:1px solid #ccd7de;border-radius:9px;background:white}
+input{display:block;padding:9px 11px;margin-top:5px;width:100%;min-width:0;max-width:100%;font-size:16px;font-weight:400;color:var(--ink)}
+button{cursor:pointer;min-height:42px;padding:7px 15px;font-weight:600}
+button:hover{border-color:var(--brand)}
+:focus-visible{outline:3px solid #229bda;outline-offset:2px}
+.card,.report{background:white;padding:18px 20px;border:1px solid var(--line);border-radius:14px;margin-bottom:10px}
+.title{justify-content:start;gap:10px}
+.id{color:var(--brand);background:#e6f3ef;border-radius:7px;padding:3px 7px;font:600 13px/1.5 ui-monospace,monospace}
+.rule{padding:4px 0 0 40px}
+.desc{overflow-wrap:anywhere;min-width:0}
+.choices{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;flex-shrink:0}
+.choices button{min-width:0;padding:7px 10px;font-size:14px;font-weight:500;color:var(--muted)}
+.choices [aria-pressed=true]{background:#465b70;border-color:transparent;color:white;font-weight:650}
+.choices .ok[aria-pressed=true]{background:#097366}
+.choices .missing[aria-pressed=true]{background:var(--warm)}
+.choices .issue[aria-pressed=true]{background:#ad3440}
+.choices .running[aria-pressed=true]{background:#2d59a1}
+.text{color:var(--brand);padding:5px 0;background:transparent;border:0;font-size:14px}
+.edit,.fields:not(:empty){margin-top:14px;border-top:1px solid var(--line);padding-top:13px}
+.fields:has(input[type=datetime-local]){grid-template-columns:1fr 1fr 1.45fr}
+.hint{font-size:14px;color:var(--warm);grid-column:1/-1}
+[hidden]{display:none!important}
+footer{position:sticky;bottom:0;padding:14px 0 max(14px,env(safe-area-inset-bottom));background:white;border-top:1px solid var(--line);margin-top:18px}
+footer button{flex-shrink:0}
+.primary{background:var(--brand);color:white;border-color:var(--brand)}
+.primary:hover{background:#095953}
+#counts{font-weight:650}
+pre{margin:0;white-space:pre-wrap;font:inherit;line-height:1.85;overflow-wrap:anywhere}
+#preview{padding:22px 0}
+.actions{justify-content:flex-start;flex-wrap:wrap;margin:14px 0}
+#message{color:var(--brand)}
+@media(max-width:790px){
+ .row{display:block}.choices{margin-top:13px}.choices button{padding:6px 2px;font-size:14px}
+ .card,.report{padding:15px 13px}.bar{width:85px}.head{padding:16px 0 12px}
+ h1{font-size:25px}.head p{font-size:13px}header{padding:14px 0}
+ .fields:has(input[type=datetime-local]),.fields,.edit{grid-template-columns:1fr}
+ footer small{display:block;font-size:12px}#counts{font-size:14px}
+}
+@media(max-width:380px){
+ .choices{gap:3px}.choices button{font-size:13px}
+ .logo{font-size:15px}small{font-size:12px}.meta{gap:8px}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="logo">
+    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M7 4H4v16h16V4h-3M9 2h6v4H9zM8 13l3 3 5-6"/>
+    </svg>天枢 · 实验室巡检
+  </div>
+  <small id="today"></small>
+</header>
+<section id="check">
+  <div class="head">
+    <div><h1>离场检查</h1><p class="muted">按本室规程逐点核对。遇到紧急情况，请先按预案处置。</p></div>
+    <div><strong id="progress"></strong><div class="bar"><div id="fill"></div></div></div>
+  </div>
+  <div class="meta">
+    <label>实验室 / 房间<input id="room" placeholder="填写房间代号" maxlength="48"></label>
+    <label>巡检人<input id="inspector" placeholder="姓名或值班代号" maxlength="38"></label>
+  </div>
+  <div class="title" style="justify-content:space-between;margin-bottom:5px">
+    <h2>检查点 <small>· 试用示例，可修改</small></h2>
+    <button class="text" id="edit" aria-expanded="false">编辑检查点</button>
+  </div>
+  <p class="hint" id="editWarning" hidden>修改点位或预期状态会清空该点的巡检记录。</p>
+  <div id="cards"></div>
+  <p class="muted">“持续运行”仅用于本班已获准运行的设备。无法确认授权时，请交管理员核实。</p>
+</section>
+<section id="preview" hidden>
+  <h1>巡检交接单</h1>
+  <p class="muted">按本室规定保存并交给接班人。导出仅保存文件，不会自动通知他人。</p>
+  <div class="actions">
+    <button id="back">返回修改</button>
+    <button id="copy">复制文字</button>
+    <button id="save" class="primary">导出文本</button>
+  </div>
+  <p id="message" role="status"></p>
+  <div class="report"><pre id="report"></pre></div>
+</section>
+</main>
+<footer id="foot">
+  <div class="actions" style="margin:0 auto;justify-content:space-between">
+    <div><div id="counts" aria-live="polite"></div><small>仅本页暂存，关闭或刷新前请导出。</small></div>
+    <button class="primary" id="view">查看交接单</button>
+  </div>
+</footer>
+<template id="point">
+  <section class="card">
+    <div class="row">
+      <div class="desc">
+        <div class="title"><span class="id"></span><h2></h2></div>
+        <p class="rule"></p>
+      </div>
+      <div class="choices" role="group"></div>
+    </div>
+    <div class="edit" hidden>
+      <label>点位名称<input maxlength="38"></label>
+      <label>预期状态<input maxlength="90"></label>
+    </div>
+    <div class="fields"></div>
+  </section>
+</template>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const points = [
+  ['实验工作台','台面按规程整理，物品已归位'],
+  ['工具柜','借还记录与柜内物品相符'],
+  ['充电区','充电状态与本班安排一致'],
+  ['测试电源','核对本班停用清单和实际状态'],
+  ['连续运行设备','逐台核对运行许可、时限和值守人']
+];
+const choices = {unseen:'未查', ok:'符合', missing:'缺记录', issue:'异常', running:'持续运行'};
+const fields = {
+  missing:[['note','缺少什么记录'],['owner','补交人']],
+  issue:[['note','现场情况与后续处理'],['owner','跟进人']],
+  running:[['device','设备编号'],['owner','值守人'],['until','授权截止时间','datetime-local']]
+};
+const pad = n => String(n).padStart(2,'0');
+const stamp = date => date.getFullYear()+'-'+pad(date.getMonth()+1)+'-'+pad(date.getDate())+' '+pad(date.getHours())+':'+pad(date.getMinutes());
+$('today').textContent = stamp(new Date()).slice(0,10);
+
+function renderDetails(item) {
+  const box = item.el.querySelector('.fields');
+  box.replaceChildren();
+  for (const [key,caption,type] of fields[item.state] || []) {
+    const label = document.createElement('label');
+    label.textContent = caption;
+    const input = document.createElement('input');
+    input.type = type || 'text';
+    input.maxLength = 140;
+    input.value = item.data[key] || '';
+    input.oninput = () => { item.data[key] = input.value.trim(); update(); };
+    label.append(input);
+    box.append(label);
+  }
+  if (box.childElementCount) {
+    const hint = document.createElement('p');
+    hint.className = 'hint';
+    box.append(hint);
+  }
+}
+
+function select(item,state) {
+  if (item.state === state) return;
+  item.state = state;
+  item.data = {};
+  for (const button of item.el.querySelectorAll('.choices button'))
+    button.setAttribute('aria-pressed', button.className === state);
+  renderDetails(item);
+}
+const items = points.map(([name,rule],i) => {
+  const el = $('point').content.firstElementChild.cloneNode(true);
+  const item = {name,rule,el};
+  el.querySelector('.id').textContent = pad(i+1);
+  const group = el.querySelector('.choices');
+  for (const [key,text] of Object.entries(choices)) {
+    const button = document.createElement('button');
+    button.className = key;
+    button.textContent = text;
+    button.onclick = () => { select(item,key); update(); };
+    group.append(button);
+  }
+  function describe() {
+    el.querySelector('h2').textContent = item.name || '点位未命名';
+    el.querySelector('.rule').textContent = item.rule || '预期状态未填';
+    group.setAttribute('aria-label', pad(i+1)+' '+item.name);
+  }
+  el.querySelectorAll('.edit input').forEach((input,j) => {
+    const key = j ? 'rule' : 'name';
+    input.value = item[key];
+    input.oninput = () => {
+      item[key] = input.value.trim();
+      select(item,'unseen');
+      describe();
+      update();
+    };
+  });
+  describe();
+  select(item,'unseen');
+  $('cards').append(el);
+  return item;
+});
+
+function status(item,now) {
+  const {state,data} = item;
+  const reminders = [];
+  if (!item.name || !item.rule) reminders.push('补齐点位和预期状态');
+  if (state==='unseen') reminders.push('到场补查');
+  if (state==='missing') reminders.push('补齐规定记录');
+  if (state==='issue') reminders.push('按本室规程跟进异常');
+  const absent = (fields[state] || []).filter(([key]) => !data[key]).map(([,label]) => label);
+  if (absent.length) reminders.push('待补 '+absent.join('、'));
+  if (state==='running' && data.until && !(Date.parse(data.until)>now))
+    reminders.push('授权已到期或时间无效');
+  let label = choices[state];
+  if (state==='running') {
+    label = reminders.length ? '持续运行待核实' : '获准运行（人工登记）';
+    if (reminders.length) reminders.push('请管理员核实');
+  }
+  if (state==='ok' && reminders.length) label='待核实';
+  return {label,reminders,pending:reminders.length>0};
+}
+
+function update() {
+  const now = Date.now();
+  const checked = items.filter(item=>item.state!=='unseen').length;
+  $('progress').textContent = '已查 '+checked+' / '+items.length;
+  $('fill').style.width = checked/items.length*100+'%';
+  let pending=0;
+  for (const item of items) {
+    const result = status(item,now);
+    const hint = item.el.querySelector('.hint');
+    if (hint) hint.textContent = result.reminders.join(' · ');
+    if (result.pending && item.state!=='unseen') pending++;
+  }
+  $('counts').textContent = '未查 '+(items.length-checked)+' 项 · 待跟进 '+pending+' 项';
+}
+$('edit').onclick = () => {
+  const editing = $('edit').getAttribute('aria-expanded') !== 'true';
+  $('edit').setAttribute('aria-expanded',editing);
+  $('edit').textContent = editing ? '完成编辑' : '编辑检查点';
+  document.querySelectorAll('.edit').forEach(section=>section.hidden=!editing);
+  $('editWarning').hidden=!editing;
+};
+
+function makeReport() {
+  const now = new Date();
+  const lines = ['天枢 · 实验室离场交接单', '制单时间  '+stamp(now),
+    '实验室  '+($('room').value.trim() || '待补填'), '巡检人  '+($('inspector').value.trim() || '待补填')];
+  const pending=[], done=[];
+  items.forEach((item,i) => {
+    const {label,reminders,pending:follow} = status(item,now.getTime());
+    const record = [pad(i+1)+'  '+(item.name || '未命名')+'  【'+label+'】','预期  '+(item.rule || '待补填')];
+    for (const [key,caption,type] of fields[item.state] || []) {
+      const value = item.data[key] || '待补填';
+      record.push(caption+'  '+(type==='datetime-local'?value.replace('T',' '):value));
+    }
+    if (follow) record.push('下一步  '+reminders.join('，'));
+    (follow?pending:done).push(record.join('\n'));
+  });
+  lines.push('', '待补查或跟进（'+pending.length+'）',pending.join('\n\n') || '无',
+    '', '其他已记录点位（'+done.length+'）',done.join('\n\n') || '无',
+    '', '仅供交接，按本室规程复核。', '接班复核人 ______    时间 ______    处理结果 ______');
+  $('report').textContent = lines.join('\n');
+  return $('report').textContent;
+}
+function preview(show) {
+  $('preview').hidden=!show;
+  $('foot').hidden=$('check').hidden=show;
+  $('message').textContent='';
+  if (show) makeReport();
+  else update();
+  window.scrollTo(0,0);
+  $(show?'back':'room').focus({preventScroll:true});
+}
+$('view').onclick=()=>preview(true);
+$('back').onclick=()=>preview(false);
+$('copy').onclick=async()=>{
+  const text=makeReport();
+  try {
+    await navigator.clipboard.writeText(text);
+    $('message').textContent='已复制交接单';
+  } catch {
+    window.getSelection().selectAllChildren($('report'));
+    $('message').textContent='已选中文字，请手动复制或导出。';
+  }
+};
+$('save').onclick=()=>{
+  const text=makeReport();
+  const link=document.createElement('a');
+  link.href=URL.createObjectURL(new Blob(['\uFEFF',text],{type:'text/plain;charset=utf-8'}));
+  link.download='离场交接单-'+stamp(new Date()).replace(/[- :]/g,'')+'.txt';
+  link.click();
+  setTimeout(()=>URL.revokeObjectURL(link.href),30000);
+};
+update();
+setInterval(()=>{if ($('preview').hidden) update();},30000);
+</script>
+</body>
+</html>
